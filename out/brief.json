@@ -1,70 +1,50 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06 08:35",
- "total": 27,
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07 08:35",
+ "total": 28,
  "sections": [
   {
    "tag": "规划-十五五",
    "items": [
     {
-     "title": "曼联主场迎战考文垂前，球迷抗议新球场计划封锁球队大巴_足球新闻",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhYlJLQ0phUjZJY0FUTDdQakk5YW1WcG5PZHB2SklvVXRlVTVTVUd1eEV6YnB2TXVqWHZxbUxVVndUNVNmc1NOZWlreVllZw?oc=5",
-     "summary": "曼联主场迎战考文垂前，球迷抗议新球场计划封锁球队大巴_足球新闻 懂球帝",
+     "title": "今日数据精选：猪价十年新低后初现反转信号；多城马拉松赛事拉动消费",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HN0d0LUh5TGVmWEtvRjBOWDl3Unlaa2trci1BSVdYQWRPRkVXaWNKSV8wRmVJbmw1cS1UQVZiYUlSS2wwM1J0V1B0bkIxd0lENHd4TkV6RTFDQQ?oc=5",
+     "summary": "今日数据精选：猪价十年新低后初现反转信号；多城马拉松赛事拉动消费 上观新闻",
+     "source": "上观新闻",
+     "pub": "2026-12-07 04:29",
+     "tag": "规划-十五五",
+     "channel": "rss",
+     "brief": "今日数据精选：猪价十年新低后初现反转信号；多城马拉松赛事拉动消费 上观新闻。"
+    },
+    {
+     "title": "万村一心！2026年“农行杯”广东省“百县千镇万村”篮球赛中山古镇开赛",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXdEQUdvQkFpVFBraW5pX0ppU2JLWlQ3Q1I2R1A5OWVxSG5qMGw0RU5fTGN6TFBYLUFKaFB5blZtYmlZcGZDZjZyaXR0TEtBdGhFU2t1VkZfcEdjNWFkYmVXa1pVdW1GeEMzdlFFS0JtV2FjUUlhYTNlcHFyMzk5U183UFNkVXVLV3Vybw?oc=5",
+     "summary": "万村一心！2026年“农行杯”广东省“百县千镇万村”篮球赛中山古镇开赛 Sohu",
+     "source": "Sohu",
+     "pub": "2026-12-06 22:02",
+     "tag": "规划-十五五",
+     "channel": "rss",
+     "brief": "万村一心！2026年“农行杯”广东省“百县千镇万村”篮球赛中山古镇开赛 Sohu。"
+    },
+    {
+     "title": "奥林匹亚预备队不败夺春季赛冠军_足球新闻",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CWnZ6YUpmV1F1WHNhTlJVbW14NTN0emhpdDVzc180NU44X1lzUXJpc2dDVDBPQTl6clhUQ056ZkNudTFMZjhMdE1nd2NUUQ?oc=5",
+     "summary": "奥林匹亚预备队不败夺春季赛冠军_足球新闻 懂球帝",
      "source": "懂球帝",
-     "pub": "2026-12-05 22:05",
+     "pub": "2026-12-06 03:34",
      "tag": "规划-十五五",
      "channel": "rss",
-     "brief": "曼联主场迎战考文垂前，球迷抗议新球场计划封锁球队大巴_足球新闻 懂球帝。"
+     "brief": "奥林匹亚预备队不败夺春季赛冠军_足球新闻 懂球帝。"
     },
     {
-     "title": "拜仁计划明年初与金玟哉会谈商讨未来_足球新闻",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TUGFacjJnVWtHQ2dTQloyMnpSZ3BMak5aYWRzR0tpRnFaRGhFWDNVcGR3a3hLdFZldkY4ZFhZT1gzOFR5cERVSm5lYlZZdw?oc=5",
-     "summary": "拜仁计划明年初与金玟哉会谈商讨未来_足球新闻 懂球帝",
-     "source": "懂球帝",
-     "pub": "2026-12-05 20:05",
+     "title": "瓦利德·萨迪在苏黎世出席体育场馆与安全委员会会议| 阿尔及利亚新闻社 - وكالة الأنباء الجزائرية",
+     "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPS0tZeXRLWXFhbE53OVVibzdpQzRKeGRGTC1XX1ZOMGFHSTJYU2NkRmhGUFRIcG52Nkg0WWJ6SXB2SWVucC1YczVJYWJoMy13Ri1udUFtRlE3b2RsZ1NoLUgzSV9NVXM2QXN6VGlrYjRvQU14bXNpR3Q1ckg2ZDZVY1U5RGV0U0d6ZFBsYVJyQnZRR3lwMjdId240VTh2dk1wM3A0cTZNWEdsajhVN2hfbk5VMUxXc0N1a1RuYkJtZGU5V2g1LUJKQkMwaWN0RkNqNlo3c2pGcHJKUXAxNmtMUFVkN3VIbzdhSVlvWHYzZUxhU2dSZUdpM21GeDVGd01jbmNDcVFwTER4bUZNa0xzLTVrU2dxR0lrTWRjcXUzUEYzczFVRnd1OXJMNlp2UHBtNXo1RU56RHlvUzFZNFlDYVd3bEYwRzEtV2djbUVfNlBWUUx6Z1Q3bGQzQ0pSX2FEaF9nQ0NHT3pjcUR2bFZtYXBfejU4bFN1bnc?oc=5",
+     "summary": "瓦利德·萨迪在苏黎世出席体育场馆与安全委员会会议| 阿尔及利亚新闻社 وكالة الأنباء الجزائرية",
+     "source": "وكالة الأنباء الجزائرية",
+     "pub": "2026-12-06 02:47",
      "tag": "规划-十五五",
      "channel": "rss",
-     "brief": "拜仁计划明年初与金玟哉会谈商讨未来_足球新闻 懂球帝。"
-    },
-    {
-     "title": "一场户外赛事，千人“骑遇”广西阳朔山水画廊",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRlBjLTBRUFQ1VVpibXdJVVJaTlhZUHhjOFY4Z2FIREZya3J3MldXR0ZpUmljYkhFbFRCSVVlMFZLcFEycllYajlLUlQxWURjOGF4M1JGWnIxdDFhM3o0Y1I5VzdkQzUtTzBKNVNRNjZoMmIzMmlVd0ZpTEhjR1E?oc=5",
-     "summary": "一场户外赛事，千人“骑遇”广西阳朔山水画廊 广西新闻网",
-     "source": "广西新闻网",
-     "pub": "2026-12-05 19:49",
-     "tag": "规划-十五五",
-     "channel": "rss",
-     "brief": "一场户外赛事，千人“骑遇”广西阳朔山水画廊 广西新闻网。"
-    },
-    {
-     "title": "莫德里奇是否离开米兰 意媒列出四大因素_足球新闻",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJNXJ2Q21DajFXS293WlBYM05YV0ZfN3RrTzFLOXdKemc4bU51LTVNaThNMGpQUFRYZEtzaVdDZC1IbHRlS0dwZWVOQTZaZw?oc=5",
-     "summary": "莫德里奇是否离开米兰 意媒列出四大因素_足球新闻 懂球帝",
-     "source": "懂球帝",
-     "pub": "2026-12-05 16:20",
-     "tag": "规划-十五五",
-     "channel": "rss",
-     "brief": "莫德里奇是否离开米兰 意媒列出四大因素_足球新闻 懂球帝。"
-    },
-    {
-     "title": "山东发布体育强省建设“十五五”规划 设定六项主要指标",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tNXhtUkZxNVl6eEg1NE41NEtvRzBnTzEzM0NnQ3hNVVlIN0o1YVZOY0YtdmZqRDR6NE1ZOUd5U0dmZUVsOFZtRTBldl95Z1VMdHd0dUpwbS12VzFkN3h4VjM0YXo1MjNzaHVOSjFRTDZacWtzc0I4?oc=5",
-     "summary": "山东发布体育强省建设“十五五”规划 设定六项主要指标 xiajin.gov.cn",
-     "source": "xiajin.gov.cn",
-     "pub": "2026-12-05 13:51",
-     "tag": "规划-十五五",
-     "channel": "rss",
-     "brief": "山东发布体育强省建设“十五五”规划 设定六项主要指标 xiajin.gov.cn。"
-    },
-    {
-     "title": "【招牌赛事】终于等到这场土超信心满满！！",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVjA4LU95cUFucnFCM2xnbEFMd203aVZEX2x6X0FMaWpmWFBVdzRWYVR3ZXppZzd3dG9JVTRhcGp0aDViZ0dMaXhaWGxzbDFYSnA4?oc=5",
-     "summary": "【招牌赛事】终于等到这场土超信心满满！！ 捷报比分网",
-     "source": "捷报比分网",
-     "pub": "2026-12-05 13:46",
-     "tag": "规划-十五五",
-     "channel": "rss",
-     "brief": "【招牌赛事】终于等到这场土超信心满满！！ 捷报比分网。"
+     "brief": "瓦利德·萨迪在苏黎世出席体育场馆与安全委员会会议| 阿尔及利亚新闻社 وكالة الأنباء الجزائرية。"
     }
    ]
   },
@@ -72,64 +52,64 @@
    "tag": "政策-体教融合",
    "items": [
     {
-     "title": "国家体育总局科教司一级调研员隆...",
-     "url": "https://www.sport.gov.cn/n315/n20001395/c30213405/content.html",
+     "title": "《合作组建国家高水平运动队管理办法（试行）》答记者问",
+     "url": "https://www.sport.gov.cn/n315/n331/n405/c28972066/content.html",
      "summary": "",
      "source": "体育总局-信息公开",
-     "pub": "2026-12-06 08:35",
+     "pub": "2026-12-07 08:34",
      "tag": "政策-体教融合",
      "channel": "page",
      "brief": "（该源未提供摘要，点标题看原文）"
     },
     {
-     "title": "全民健身场地设施",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vY2hsWFFxTDhlWG9UYmRuR3I4RE1pVGtHZUc4UWNwUzVfbTMzUWtEQm1ZMmtrUGlzQVRBekVhdFdtWVFnTktBQWdESXhmeXhfTUFKa1Fjc2hGNmdJNUdWUzdkRnpadnVFY1hBaWRjWmM0RU9PSl9KaVVrMXA?oc=5",
-     "summary": "全民健身场地设施 北京市体育局",
+     "title": "体育总局 人力资源社会保障部有关司局负责同志就印发《足球教练...",
+     "url": "https://www.sport.gov.cn/n315/n331/n405/c28934700/content.html",
+     "summary": "",
+     "source": "体育总局-信息公开",
+     "pub": "2026-12-07 08:34",
+     "tag": "政策-体教融合",
+     "channel": "page",
+     "brief": "（该源未提供摘要，点标题看原文）"
+    },
+    {
+     "title": "2026-2027赛季中国男子篮球职业联赛 北京控股VS四川锦城",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzJCbjAyU0drcEU2aHhSdkpRX1dmTVpKdEhPT3pjNG0zb3VpWnhmeGs3Si00SHRxOFRROEhiM1RuNTdDaU1ZRDlRY2NiMGpUNUg5em1jZDFSYWNWdExSSHlRUUVVRnVkb0FGVlNwdDA0Qjlad2ptalIyQ1I3Ql9SWA?oc=5",
+     "summary": "2026-2027赛季中国男子篮球职业联赛 北京控股VS四川锦城 北京市人民政府门户网站",
+     "source": "北京市人民政府门户网站",
+     "pub": "2026-12-06 23:26",
+     "tag": "政策-体教融合",
+     "channel": "rss",
+     "brief": "2026-2027赛季中国男子篮球职业联赛 北京控股VS四川锦城 北京市人民政府门户网站。"
+    },
+    {
+     "title": "融汇直江・亲子同行｜150组家庭水岸寻宝，2026长三角亲子户外定向挑战赛绍兴镜湖落幕",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTQmZDbXdCRXl4UXJaUDB0ZERNV3NIU0xCUTlVb2hFSFc3ekZrUHV6WGxqaW1TWXU1Ymp1SjdwZE5pcEZsVUI1bTA2THBTMmZWdTB5RGNZOHRld0IzV2ZydldxN0MzWHVLZjJFbg?oc=5",
+     "summary": "融汇直江・亲子同行｜150组家庭水岸寻宝，2026长三角亲子户外定向挑战赛绍兴镜湖落幕 中华网",
+     "source": "中华网",
+     "pub": "2026-12-06 22:21",
+     "tag": "政策-体教融合",
+     "channel": "rss",
+     "brief": "融汇直江・亲子同行｜150组家庭水岸寻宝，2026长三角亲子户外定向挑战赛绍兴镜湖落幕 中华网。"
+    },
+    {
+     "title": "全国触式橄榄球公开赛落子南京",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjVUQ203dmJrUzVCc0VseWdCOGxtWkFIV0Y1YzdGNGtYT1FnMjkzanZkbjBJRS12YjdIVF9hdEQ1MkR3RDVtcWVVS0tfQTk5a2kxNFJiNmZiRFdTeTd1QlhBc3U4d1lwR2RGX1M4N19kVVNiNGd3TzRZN0I0ajZfWjh1cDdiWER2X2N4WQ?oc=5",
+     "summary": "全国触式橄榄球公开赛落子南京 Sohu",
+     "source": "Sohu",
+     "pub": "2026-12-06 21:17",
+     "tag": "政策-体教融合",
+     "channel": "rss",
+     "brief": "全国触式橄榄球公开赛落子南京 Sohu。"
+    },
+    {
+     "title": "提技能 惠民生 2026年北京市体育局群体工作业务培训会顺利举办",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWHRGc3AzeUdxbFR1Y3Z6dTdPa0Q5NHBaUV9kOVYzUk1CMkJPR085ZGhOZ0RBbXJkVVNUazItOUFfSC1QM0FwdjktLVFTRlJwT0szbHhJRTNHYkVwZjBNd2YyM1F5cFBwSDNzREVyNC1Cd3JnRFFDdWlYNUpUNUNEWXNGNkw?oc=5",
+     "summary": "提技能 惠民生 2026年北京市体育局群体工作业务培训会顺利举办 北京市体育局",
      "source": "北京市体育局",
-     "pub": "2026-12-06 01:03",
+     "pub": "2026-12-06 15:14",
      "tag": "政策-体教融合",
      "channel": "rss",
-     "brief": "全民健身场地设施 北京市体育局。"
-    },
-    {
-     "title": "2026年海峡两岸暨港澳地区群众体育系列赛—匹克球赛在厦门开赛",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85NEJNWXhWU1UxMzFiLTZjby0yRXNqUWFWVlJiSUwyS0ZxNUsyajVHVVRUV3U1Vk1FSHFKOVZuajQ1N1ctSjZMSFowTGdXbjdRd3FFOUpHOXhhcHR2RV9QR211YkU2blI4RHprTg?oc=5",
-     "summary": "2026年海峡两岸暨港澳地区群众体育系列赛—匹克球赛在厦门开赛 东南网",
-     "source": "东南网",
-     "pub": "2026-12-05 21:41",
-     "tag": "政策-体教融合",
-     "channel": "rss",
-     "brief": "2026年海峡两岸暨港澳地区群众体育系列赛—匹克球赛在厦门开赛 东南网。"
-    },
-    {
-     "title": "超200支队伍参与 2026年广州市中小学生篮球比赛闭幕 - https://xxsb.gz",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWloycUh4SnNFLWhaNTJaaDZZY29QWnRLVGNzQlh5UlRFU1NzbFhCWWtJODNJRGV6Z3NVNmxVaVZUZGlDdHZfSlFIdjRtWFRrWUxBdUNkQ2Q2R0JZVmR0S3NKVXV1UUNNV1BIdWNDVEpybW9ITjJMaVp6RHJhc1FLZHJ2ckM?oc=5",
-     "summary": "超200支队伍参与 2026年广州市中小学生篮球比赛闭幕 https://xxsb.gz-cmc.com/",
-     "source": "https://xxsb.gz-cmc.com/",
-     "pub": "2026-12-05 20:53",
-     "tag": "政策-体教融合",
-     "channel": "rss",
-     "brief": "超200支队伍参与 2026年广州市中小学生篮球比赛闭幕 https://xxsb.gz-cmc.com/。"
-    },
-    {
-     "title": "运动会+博览会 这场智力项目盛宴在杭州开幕",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zNlV5VnMwUnZRUGQyZ3IwdWJmTVRtS0JsQlYzMkxFUTN0dXdLbFl4TXVXWWt3enZNOVhQMHhDZTgtSnBWNkhQdXRWVlltWXNHY2h4R2k5ZG9JSGJKbnVqYWVIRWV3R0dLZVhaVVhFekdGRmxVQWJWSlpJdnF4UQ?oc=5",
-     "summary": "运动会+博览会 这场智力项目盛宴在杭州开幕 杭州网",
-     "source": "杭州网",
-     "pub": "2026-12-05 19:51",
-     "tag": "政策-体教融合",
-     "channel": "rss",
-     "brief": "运动会+博览会 这场智力项目盛宴在杭州开幕 杭州网。"
-    },
-    {
-     "title": "【记者小何】中办、国办联合发文！明确要求全面实行中小学生每天一节体育课！",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RREktTHlPVGZ4VlYybzRnNmZIWWRWeHVrbnd3WUYzWUh3azdUWFZPTW9Ec1pTU24xX2VQamRFdDk5ZGpvQjY4RXl0ai1aMjJoZ2dVeHlucE0?oc=5",
-     "summary": "【记者小何】中办、国办联合发文！明确要求全面实行中小学生每天一节体育课！ 湖北日报传媒集团",
-     "source": "湖北日报传媒集团",
-     "pub": "2026-12-05 19:03",
-     "tag": "政策-体教融合",
-     "channel": "rss",
-     "brief": "【记者小何】中办、国办联合发文！明确要求全面实行中小学生每天一节体育课！ 湖北日报传媒集团。"
+     "brief": "提技能 惠民生 2026年北京市体育局群体工作业务培训会顺利举办 北京市体育局。"
     }
    ]
   },
@@ -137,64 +117,64 @@
    "tag": "经济-产业数据",
    "items": [
     {
-     "title": "“超级体育周”三赛齐发 北京以顶级赛事矩阵夯实赛事名城建设",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yeWFfZ0lYQTAyaGE4U0N4V1VkNVJTY2FhUHR3THNBT1pScF9STmxJSWVXYmllWU5nOUhQbWJJN1JNQVExR1I3bWZDbkpPU0RlZnRMaU55RmNYUEp0MVE?oc=5",
-     "summary": "“超级体育周”三赛齐发 北京以顶级赛事矩阵夯实赛事名城建设 京报网",
-     "source": "京报网",
-     "pub": "2026-12-06 08:10",
-     "tag": "经济-产业数据",
-     "channel": "rss",
-     "brief": "“超级体育周”三赛齐发 北京以顶级赛事矩阵夯实赛事名城建设 京报网。"
-    },
-    {
-     "title": "从商圈跑向公园！深圳市户外运动系列活动启动",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlZubVlDMWtuZU5CS2lTX1FUWE9lRUR6SUZmeTE0MnptM0FxSVNaQUFtYUZDVElaZ2Y0Ny1vc2V4MkRNQU5ucS1KVElmc1U4eXJDRUpybTJ4NlBQTnZXNUFXdFBoS2dkTEtId0tOQWlnT1RGLVhleGRvekJuamlFSm0xVUV0UkZxeFVtWg?oc=5",
-     "summary": "从商圈跑向公园！深圳市户外运动系列活动启动 Sohu",
+     "title": "体育搭台经济唱戏 京城周末观赛热潮点燃消费活力",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIVEJwMW1xQ0FfTE1tcnhSZFRiZEFKVjY1N1BscWVNamxmVnlwbmdPM05kTWVKYnBMeVo5WFpqUUhsWGJkdDZULXUzVnFJc2oxRFE?oc=5",
+     "summary": "体育搭台经济唱戏 京城周末观赛热潮点燃消费活力 Sohu",
      "source": "Sohu",
-     "pub": "2026-12-05 23:19",
+     "pub": "2026-12-07 07:58",
      "tag": "经济-产业数据",
      "channel": "rss",
-     "brief": "从商圈跑向公园！深圳市户外运动系列活动启动 Sohu。"
+     "brief": "体育搭台经济唱戏 京城周末观赛热潮点燃消费活力 Sohu。"
     },
     {
-     "title": "不止冰雪赛事冠名，长虹用AI打通赛场竞技与生活热爱",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVYyZHlUZks1UUlocjNPYXk3dmZkTEJIU0dheWtHQ2Frd2xUUjc2akVTb3lqRGZmNVJTb1RsVmZVUnYzR3N3YnhqNGlOTFk4S2luc3lYS1E1TE9NVkprRk41UVNiZ2syZGdBQ1d1RW9hYUpXVlJ1NjFweFRwR3F1LUlZazMyOE5iSmhla1ZhdkdTRmFKNVcwMGJXTVhIQQ?oc=5",
-     "summary": "不止冰雪赛事冠名，长虹用AI打通赛场竞技与生活热爱 微博",
-     "source": "微博",
-     "pub": "2026-12-05 22:59",
+     "title": "国乒四连冠！2026年成都国际乒联混合团体世界杯在成都高新体育中心收官",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTN2d4a1B0VDN6QjhybFdXeTRBanp2RnYxQlQ3dzkwMEhkT0J0aUQ1bVlCN1JWa0pDRndDYVRRSzU3WkhCX3lLdWZFaU5ZaXIyRW5SNU05N0FFODdqWE5McU9zTGo5YkY3eHRvZEpMNUFJUQ?oc=5",
+     "summary": "国乒四连冠！2026年成都国际乒联混合团体世界杯在成都高新体育中心收官 新浪财经",
+     "source": "新浪财经",
+     "pub": "2026-12-07 04:29",
      "tag": "经济-产业数据",
      "channel": "rss",
-     "brief": "不止冰雪赛事冠名，长虹用AI打通赛场竞技与生活热爱 微博。"
+     "brief": "国乒四连冠！2026年成都国际乒联混合团体世界杯在成都高新体育中心收官 新浪财经。"
     },
     {
-     "title": "特写：武汉户外运动正当时",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZGdxTXNXMzBudktOMUl0bzExX05VaFZLQUhwM1VoZHJram94c1h2Z0lRUUxwQjJ2amdsWmk3Vi1iQjdwaWpwV1VRMWFjaDFDSkY5MzBBeUN5R1F0R2RMbEhqX1lPOTRzMEM0VUx4THNFX082?oc=5",
-     "summary": "特写：武汉户外运动正当时 新华网",
-     "source": "新华网",
-     "pub": "2026-12-05 22:29",
+     "title": "马拉松“超级比赛日”收官：运动品牌发力，催热文旅商机",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlX2VXTzlYUktiZ2dGUmlJYlc0dlBOX3BXTWJTejNQMkctaXZiMXM3VXJkRTVYblFhQlkxU3NoeGN3REZqc3Y4TUREaXUyZU5W?oc=5",
+     "summary": "马拉松“超级比赛日”收官：运动品牌发力，催热文旅商机 第一财经",
+     "source": "第一财经",
+     "pub": "2026-12-07 01:08",
      "tag": "经济-产业数据",
      "channel": "rss",
-     "brief": "特写：武汉户外运动正当时 新华网。"
+     "brief": "马拉松“超级比赛日”收官：运动品牌发力，催热文旅商机 第一财经。"
     },
     {
-     "title": "足球点亮盐都夜 自贡13个“第二观赛区”同步燃情",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwNXVxVWFLR0JXVWF5SXA1OXBMNGtncmdQdThGSWRwYnktS2xTX0Q4RUtlSTRic0pfQ2pRa0lfWV94RWVrUkR6THFPcjhVaXFBRXc?oc=5",
-     "summary": "足球点亮盐都夜 自贡13个“第二观赛区”同步燃情 自贡网",
-     "source": "自贡网",
-     "pub": "2026-12-05 21:33",
-     "tag": "经济-产业数据",
-     "channel": "rss",
-     "brief": "足球点亮盐都夜 自贡13个“第二观赛区”同步燃情 自贡网。"
-    },
-    {
-     "title": "北京一周连办三场国际顶级赛事 「双奥之城」释放赛事经济活力",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zRzJ5Q1BJbTNEVlNmb1hnVDE1ZExBdEsxa240dDZlMF9kbUNrZnpKeWlzb0ZnS3dUVFgwU3JYMng0b0psLXQ2NEF6OXBtTGY1S3Y0S05PeWdieWFyaFpmZC00R2c?oc=5",
-     "summary": "北京一周连办三场国际顶级赛事 「双奥之城」释放赛事经济活力 Dosya Haber",
+     "title": "第五届中国龙舟大奖赛在顺德落幕，赛事市集激活湾区文旅消费",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3bC1SbmpiTmloTmsybmxlaDdGOTMzOVFXcDhZVGYzdlI0QU5EWjRpZFZrTUlsRGw3U0lDS0k5dlJxdVc4MzVYb2kwMlo4Vk4wcjE5Y1dQUmc4RXI5QTBMcG5WOGk?oc=5",
+     "summary": "第五届中国龙舟大奖赛在顺德落幕，赛事市集激活湾区文旅消费 Dosya Haber",
      "source": "Dosya Haber",
-     "pub": "2026-12-05 21:14",
+     "pub": "2026-12-06 23:10",
      "tag": "经济-产业数据",
      "channel": "rss",
-     "brief": "北京一周连办三场国际顶级赛事 「双奥之城」释放赛事经济活力 Dosya Haber。"
+     "brief": "第五届中国龙舟大奖赛在顺德落幕，赛事市集激活湾区文旅消费 Dosya Haber。"
+    },
+    {
+     "title": "世界泳联主席：运动员们被照顾得很好——短池游泳世锦赛五个比赛日27次打破世界纪录",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QWXNZQ3c3aEl3NTJ1Y2wteGdFa0ZiaGxGNlpGMGY2TFBaVTJ0VjgwRERqdEhRWWFERG1OaFprN2pKZzV5VkZSZm45X0pYcmYyMXpiYWVhS1FyVE9kNjdtSUdWT3M1aGhXa2lVd0hSTEU1c2ZnX2x1Q0ZxRTk?oc=5",
+     "summary": "世界泳联主席：运动员们被照顾得很好——短池游泳世锦赛五个比赛日27次打破世界纪录 中国日报网",
+     "source": "中国日报网",
+     "pub": "2026-12-06 18:29",
+     "tag": "经济-产业数据",
+     "channel": "rss",
+     "brief": "世界泳联主席：运动员们被照顾得很好——短池游泳世锦赛五个比赛日27次打破世界纪录 中国日报网。"
+    },
+    {
+     "title": "一周三赛，“超级赛事周”彰显北京赛事名城实力",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TVExFc25wMUFmZ0lXS3BUZ01SY29TM21fNUZGNEZUeFVGYlFBM1BHV09PVU1IaXdLOU82ZGNJS1FFMVR5S1ZramZRX1NNVlBid0V5c0FuX0ItckVxNXR1ZVI3WUE?oc=5",
+     "summary": "一周三赛，“超级赛事周”彰显北京赛事名城实力 新京报",
+     "source": "新京报",
+     "pub": "2026-12-06 18:18",
+     "tag": "经济-产业数据",
+     "channel": "rss",
+     "brief": "一周三赛，“超级赛事周”彰显北京赛事名城实力 新京报。"
     }
    ]
   },
@@ -202,34 +182,64 @@
    "tag": "深度-行业",
    "items": [
     {
-     "title": "Indra Sahdan 希望通过新的社区五人制足球计划发掘未来的“雄狮”进球高手",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObXE3ZzUzX0RfN05fdjd4dkc3S3k5WWpGUFhsOHh6S0pzVWhfSWgxUzlZVER5Z0VMcnR6VV9ST29rWkNlWEhMTGlURFQ3MjZKaWU2bHdudEM0bVZZVUdDT0J2Qy1SU09lbGpqckNIc0Ntd3NtQzY2VFlCOG93ZlEtXy04TURnRkhlanNZd2Q1blEwaWk4MmZhRlVDcjh3NW51RUhEOE5YOVhVMTdNd19seXpJNi1fZl9ZUjlQaU81akNSaVN3a3doWlRVWndjLTVMOFlhMjNRQmY5QXp6QXQ4?oc=5",
-     "summary": "Indra Sahdan 希望通过新的社区五人制足球计划发掘未来的“雄狮”进球高手 The Straits Times",
-     "source": "The Straits Times",
-     "pub": "2026-12-05 12:23",
+     "title": "蔡崇信以体树人校长计划名单揭晓 多位体育界元老为体育教育站台",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmdXTlJvZElZNG9YMFdmNTFNYzdvUEVWTTBWMWN0UjJmYTVtOVpuU0VFdlBoWU85TGRWOUhfdm5GbTRsbTYtdkp0VklINjdlemdNQndTVTVBd1BLMDB3TS04aUptLXFSZFFmSlpLaUxtVkR2Q0FZblRYeHZHUUpLOWtlTmk?oc=5",
+     "summary": "蔡崇信以体树人校长计划名单揭晓 多位体育界元老为体育教育站台 新浪网",
+     "source": "新浪网",
+     "pub": "2026-12-06 18:36",
      "tag": "深度-行业",
      "channel": "rss",
-     "brief": "Indra Sahdan 希望通过新的社区五人制足球计划发掘未来的“雄狮”进球高手 The Straits Times。"
+     "brief": "蔡崇信以体树人校长计划名单揭晓 多位体育界元老为体育教育站台 新浪网。"
     },
     {
-     "title": "安迪·波罗伤退，大学体育半决赛受阻_足球新闻",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUTUdHcGdoS21xWkdaSzV1RGszb2JFOVlXd1YwdFliOWVqVFpKZUpscVVKekJtTExmNW9KU2ptYUFrYy1hQXM5R3FDZHFMQQ?oc=5",
-     "summary": "安迪·波罗伤退，大学体育半决赛受阻_足球新闻 懂球帝",
+     "title": "利马联盟新建VIP包厢，能否供大学体育使用待批_足球新闻",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wek1JNkVrTHc2VGl2SUdVSk5BUU9CSXBua1lSdGZhbzlybVRtbUx6c00yb3JzNWhKR0VIcmhCYW00YlVBWjdENnFhcndyZw?oc=5",
+     "summary": "利马联盟新建VIP包厢，能否供大学体育使用待批_足球新闻 懂球帝",
      "source": "懂球帝",
-     "pub": "2026-12-05 10:18",
+     "pub": "2026-12-06 13:33",
      "tag": "深度-行业",
      "channel": "rss",
-     "brief": "安迪·波罗伤退，大学体育半决赛受阻_足球新闻 懂球帝。"
+     "brief": "利马联盟新建VIP包厢，能否供大学体育使用待批_足球新闻 懂球帝。"
     },
     {
-     "title": "马德普拉塔大学生电子废弃物平台获黑客松亚军_综合体育新闻",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3cFNCRDFXR2dMLTE5VGs2RHhBSHRvYnNVZk5ZUmpRZTg1ek52T1ZGdkVyTVdxY2F5cUhsMHp5N3pQSG0zaHNLLWVFUDQ1QQ?oc=5",
-     "summary": "马德普拉塔大学生电子废弃物平台获黑客松亚军_综合体育新闻 懂球帝",
+     "title": "阿利安萨利马3-0胜大学体育 夺排球联赛三连冠_综合体育新闻",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iQVd1YUh3WVJ4aUdTZmJoV2drX250TXl2eHNhcTB1bHR6bzI5RTZNYjc4Um1TVnFjQjd2Y3ZsM1ZUQlZOcEtBM2lQZFFEZw?oc=5",
+     "summary": "阿利安萨利马3-0胜大学体育 夺排球联赛三连冠_综合体育新闻 懂球帝",
      "source": "懂球帝",
-     "pub": "2026-12-04 23:37",
+     "pub": "2026-12-06 13:33",
      "tag": "深度-行业",
      "channel": "rss",
-     "brief": "马德普拉塔大学生电子废弃物平台获黑客松亚军_综合体育新闻 懂球帝。"
+     "brief": "阿利安萨利马3-0胜大学体育 夺排球联赛三连冠_综合体育新闻 懂球帝。"
+    },
+    {
+     "title": "坎托劳1-0胜大学体育 夺秘鲁U18冠军_足球新闻",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZLXJHNlBqUHI4cnFpeko2c1FORTE5eDVydnZKSlEyMEp6a05rd2hxQWVCNHNsQjNFdC0tSmpDZTV4N3JUeTF3NmZtLWVhZw?oc=5",
+     "summary": "坎托劳1-0胜大学体育 夺秘鲁U18冠军_足球新闻 懂球帝",
+     "source": "懂球帝",
+     "pub": "2026-12-06 08:46",
+     "tag": "深度-行业",
+     "channel": "rss",
+     "brief": "坎托劳1-0胜大学体育 夺秘鲁U18冠军_足球新闻 懂球帝。"
+    },
+    {
+     "title": "免费直播nba_免费直播nba在线观看_免费直播nba在线观看无插件-咪咕体育直播",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TdE9mZmIyMzdNckNSNmhLWmdiLVlkenkzdmhKbUNna1FLZFVnNmdELVZKZVUzQUQwYWRFb0RERXJ0OHo0aHdkSTFnZWJiOWYwT3Z3OGxoV1otc3ZVU2w2bzNwVFVVWUU?oc=5",
+     "summary": "免费直播nba_免费直播nba在线观看_免费直播nba在线观看无插件-咪咕体育直播 泰伯网",
+     "source": "泰伯网",
+     "pub": "2026-12-06 05:22",
+     "tag": "深度-行业",
+     "channel": "rss",
+     "brief": "免费直播nba_免费直播nba在线观看_免费直播nba在线观看无插件-咪咕体育直播 泰伯网。"
+    },
+    {
+     "title": "大学体育宣布科尔索离队 结束九季效力_足球新闻",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83WG9zQ180UnFxSm1tbktISVF4eDBRS3pQYjVjXzRoNW5yVWFvVFN4THUzRDhYaUxVMzdIQVFZQngwaE9LTUZ6ZnJreHRaUQ?oc=5",
+     "summary": "大学体育宣布科尔索离队 结束九季效力_足球新闻 懂球帝",
+     "source": "懂球帝",
+     "pub": "2026-12-06 04:04",
+     "tag": "深度-行业",
+     "channel": "rss",
+     "brief": "大学体育宣布科尔索离队 结束九季效力_足球新闻 懂球帝。"
     }
    ]
   },
@@ -237,67 +247,67 @@
    "tag": "综合-资讯",
    "items": [
     {
-     "title": "（体育）田径——U18世界中学生夏季运动会：女子铅球决赛赛况",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVlSNV92WWdCTXVRajZBQnA5Q2lZTnhPU3RDNHJwdVlWcnlmTGFxeEMzSVJ3ZTZaQ2t3SWJkbUFjOF9RV0pLTUVDdzMzb0VKZHI2Wl84TjlZSnVCZklJOWl4YkJpbU85cm9QNzVXLVpWQmI4WVQxMV9ZaG9xMktLU1VFNGZaUTdB?oc=5",
-     "summary": "（体育）田径——U18世界中学生夏季运动会：女子铅球决赛赛况 Sohu",
+     "title": "（体育）赛车——首届国际汽联跨界拉力世界杯印尼站决赛赛况",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmNrOFotaEF5bHE0NEl6WnlPQXdXaWJGUUw4Q1hHYkp2QUIwUjNGbTRfcHdEVTBnRlBVY2RJOVhxRFRFaWxmclFhMU1RZDE5aC12MFFVZmt6dzA2VDU1bGdLM0t0NXBTQjNOaEZUZ3V1VmNDR29EdTZWRXJsMmlNM0Y2M1pOS25Q?oc=5",
+     "summary": "（体育）赛车——首届国际汽联跨界拉力世界杯印尼站决赛赛况 Sohu",
      "source": "Sohu",
-     "pub": "2026-12-05 22:53",
+     "pub": "2026-12-06 22:23",
      "tag": "综合-资讯",
      "channel": "rss",
-     "brief": "（体育）田径——U18世界中学生夏季运动会：女子铅球决赛赛况 Sohu。"
+     "brief": "（体育）赛车——首届国际汽联跨界拉力世界杯印尼站决赛赛况 Sohu。"
     },
     {
-     "title": "（体育）雪车——世界杯因斯布鲁克站：男子双人雪车赛况",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVJHMUlFZlpoTVhXVFdtdGZ4WTJkMGtldldSejVNRFVuWmVlRHBjbTUtbmRPenkxcXE4dldKQ05vVXBvVi1UWnYzd3lESXdOSkcwN0QyUHhVRlh5MzZOZjZTOUs4LS1wV3piN3V2QUFUWjl5SjBDZ2NaSUhpQmUyVjQzNFEwTXR4?oc=5",
-     "summary": "（体育）雪车——世界杯因斯布鲁克站：男子双人雪车赛况 Sohu",
+     "title": "（体育）游泳——短池世锦赛落幕",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnBGMDF6QWsxVnZ0ajRsUU44Q3pRcDdHOUtHNUNCakZlekRqVW82U1VWQVBxMEZJVUR0VWF3YUEzU1NvZDhaY0d5RWI4cURpUVJ1YkJNUkc1UXFmLWZrQ3F2UVFuQjJfSUcwSW9fdjVhNHJ3czc5LTdtWnZud3hpY2ZndmI5RFZP?oc=5",
+     "summary": "（体育）游泳——短池世锦赛落幕 Sohu",
      "source": "Sohu",
-     "pub": "2026-12-05 22:52",
+     "pub": "2026-12-06 21:50",
      "tag": "综合-资讯",
      "channel": "rss",
-     "brief": "（体育）雪车——世界杯因斯布鲁克站：男子双人雪车赛况 Sohu。"
+     "brief": "（体育）游泳——短池世锦赛落幕 Sohu。"
     },
     {
-     "title": "（体育）单板滑雪——大跳台世界杯：女子组决赛赛况",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56U084RUpzTVVEUjJmcExtbGlHMFZZMjBNQ1BTQjF4ZEstUmNWRm5KWnV1TjdJdmpEMUhaTzNzYTQ3bnFaT285UWYwcTFrbWtjU0E?oc=5",
-     "summary": "（体育）单板滑雪——大跳台世界杯：女子组决赛赛况 Sohu",
+     "title": "（体育）短道速滑——世界巡回赛（北京站）：女子1500米决赛赛况",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHRSZGVqaFd5UWYzZEpiUkE4NE5CLXJJcmNjY2Jsa0dEOE9vOTRFVTIyNmF1RHFJR2xMRHRzZU9idVZWQ3Z0ZHhPdFZCdzg4eGFpTDhZTjF5MGVIQ3p3ZjltYjJ4WmltYUNXS2VZWlJ6aTFoZTZjX1NCU1pRNU52d1h1ZFFHSjZz?oc=5",
+     "summary": "（体育）短道速滑——世界巡回赛（北京站）：女子1500米决赛赛况 Sohu",
      "source": "Sohu",
-     "pub": "2026-12-05 22:09",
+     "pub": "2026-12-06 20:21",
      "tag": "综合-资讯",
      "channel": "rss",
-     "brief": "（体育）单板滑雪——大跳台世界杯：女子组决赛赛况 Sohu。"
+     "brief": "（体育）短道速滑——世界巡回赛（北京站）：女子1500米决赛赛况 Sohu。"
     },
     {
-     "title": "（体育）游泳——短池世锦赛：男女4x100米混合泳接力赛况",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fQUQ2RlFtTDBfYmZyenFtb1Y2djdCV1dOdUpMdU5uVV9PV1RJXzVVUGY2dGRwbnZWbjdiOG8zV3VjY045cnFPN0pBdEh0S0hhYXc?oc=5",
-     "summary": "（体育）游泳——短池世锦赛：男女4x100米混合泳接力赛况 Sohu",
+     "title": "（体育）游泳——短池世锦赛：女子200米自由泳赛况",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY05sWGJXNmFkUHRNdi1sUGhYODdCaWZrLS1UYVVyTDhaZ0c3RGVqTk9aNVZJbXNhd2lta0hQRWJHVUtZZC1ZOEdtdXBLQmVrMFhzam9MYWZMbXoxSUE0T0hnT0UzV3d0bTU4UzlJeDFfX3dfYVkySjViNTg1S3h2YUI0ZjZmNDhW?oc=5",
+     "summary": "（体育）游泳——短池世锦赛：女子200米自由泳赛况 Sohu",
      "source": "Sohu",
-     "pub": "2026-12-05 22:03",
+     "pub": "2026-12-06 19:28",
      "tag": "综合-资讯",
      "channel": "rss",
-     "brief": "（体育）游泳——短池世锦赛：男女4x100米混合泳接力赛况 Sohu。"
+     "brief": "（体育）游泳——短池世锦赛：女子200米自由泳赛况 Sohu。"
     },
     {
-     "title": "（体育）游泳——短池世锦赛：女子400米混合泳赛况",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjR2aDdlVDJ0SS03YXlmcjRwNk5uaTBQNlVhaWVnWnloZ3pudUc4SDlxaHVqS3RwVXlXd1JYdzBfSjE5NlU3RHEtZmpDMmlCT1AxUWt5V3ZVZzg1SGx6aGxJZFVTRzVXUER0aTM1c3FHOWsxZ2pzQ25KbEkzeklDek04NFp0UmYt?oc=5",
-     "summary": "（体育）游泳——短池世锦赛：女子400米混合泳赛况 Sohu",
+     "title": "中国与巴西期待深化两国学生体育交流",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOek0taEVjb3laMFZqY19aYV9CTzlFSUlkVTRxSnd0YnM5aGtEZkpxQjhSS1ZaTGloaGkxckgxdWx4Z2ZzSnBybkxlMjhvTkEwcktaNW9UVDdkbGdMT3dEcGNsbGN6Z0ctRlowd25QZGVVQWZiOHlSR0h4bUVYTWdDZ0ctYnNPVkgx?oc=5",
+     "summary": "中国与巴西期待深化两国学生体育交流 Sohu",
      "source": "Sohu",
-     "pub": "2026-12-05 21:07",
+     "pub": "2026-12-06 18:01",
      "tag": "综合-资讯",
      "channel": "rss",
-     "brief": "（体育）游泳——短池世锦赛：女子400米混合泳赛况 Sohu。"
+     "brief": "中国与巴西期待深化两国学生体育交流 Sohu。"
     },
     {
-     "title": "（体育）短道速滑——世界巡回赛（北京站）复活赛赛况",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZVExCb0lxekdvVzZLUjZqUTNSZEwxSWRMbW5pM1MydlpiWTBmRnMxU0FBbkg2b2ZwRUJMemNnbzNEUXpROTd2MHdGTjY3dHBwa0E?oc=5",
-     "summary": "（体育）短道速滑——世界巡回赛（北京站）复活赛赛况 Sohu",
+     "title": "（体育）马拉松——2026上海马拉松鸣枪开跑",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXJCUTd3eTJtSlJERnpRbVU0ZTI2Mk9za0FxcWxieHEzRGg0dWdYbks5aFpkVEhQcnpWOHhIZDNSdk1xNTBHREdOZmp0Y1J5VnMzWUxtekRSTXVrWlEtUE1mMU9yTGthanNhX1V1eURfY2NKWkZaeHVfU2ZGOFFvR1lQeXdYdDJt?oc=5",
+     "summary": "（体育）马拉松——2026上海马拉松鸣枪开跑 Sohu",
      "source": "Sohu",
-     "pub": "2026-12-05 15:42",
+     "pub": "2026-12-06 11:27",
      "tag": "综合-资讯",
      "channel": "rss",
-     "brief": "（体育）短道速滑——世界巡回赛（北京站）复活赛赛况 Sohu。"
+     "brief": "（体育）马拉松——2026上海马拉松鸣枪开跑 Sohu。"
     }
    ]
   }
  ],
- "text": "体育教育破壁日报  2026-12-06\n==================================\n今日共 27 条 · 八类信息壁垒全扫描\n\n【规划-十五五】\n1. 曼联主场迎战考文垂前，球迷抗议新球场计划封锁球队大巴_足球新闻\n   → 曼联主场迎战考文垂前，球迷抗议新球场计划封锁球队大巴_足球新闻 懂球帝。\n   懂球帝 | 2026-12-05 22:05\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhYlJLQ0phUjZJY0FUTDdQakk5YW1WcG5PZHB2SklvVXRlVTVTVUd1eEV6YnB2TXVqWHZxbUxVVndUNVNmc1NOZWlreVllZw?oc=5\n2. 拜仁计划明年初与金玟哉会谈商讨未来_足球新闻\n   → 拜仁计划明年初与金玟哉会谈商讨未来_足球新闻 懂球帝。\n   懂球帝 | 2026-12-05 20:05\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TUGFacjJnVWtHQ2dTQloyMnpSZ3BMak5aYWRzR0tpRnFaRGhFWDNVcGR3a3hLdFZldkY4ZFhZT1gzOFR5cERVSm5lYlZZdw?oc=5\n3. 一场户外赛事，千人“骑遇”广西阳朔山水画廊\n   → 一场户外赛事，千人“骑遇”广西阳朔山水画廊 广西新闻网。\n   广西新闻网 | 2026-12-05 19:49\n   https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRlBjLTBRUFQ1VVpibXdJVVJaTlhZUHhjOFY4Z2FIREZya3J3MldXR0ZpUmljYkhFbFRCSVVlMFZLcFEycllYajlLUlQxWURjOGF4M1JGWnIxdDFhM3o0Y1I5VzdkQzUtTzBKNVNRNjZoMmIzMmlVd0ZpTEhjR1E?oc=5\n4. 莫德里奇是否离开米兰 意媒列出四大因素_足球新闻\n   → 莫德里奇是否离开米兰 意媒列出四大因素_足球新闻 懂球帝。\n   懂球帝 | 2026-12-05 16:20\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJNXJ2Q21DajFXS293WlBYM05YV0ZfN3RrTzFLOXdKemc4bU51LTVNaThNMGpQUFRYZEtzaVdDZC1IbHRlS0dwZWVOQTZaZw?oc=5\n5. 山东发布体育强省建设“十五五”规划 设定六项主要指标\n   → 山东发布体育强省建设“十五五”规划 设定六项主要指标 xiajin.gov.cn。\n   xiajin.gov.cn | 2026-12-05 13:51\n   https://news.google.com/rss/articles/CBMid0FVX3lxTE0tNXhtUkZxNVl6eEg1NE41NEtvRzBnTzEzM0NnQ3hNVVlIN0o1YVZOY0YtdmZqRDR6NE1ZOUd5U0dmZUVsOFZtRTBldl95Z1VMdHd0dUpwbS12VzFkN3h4VjM0YXo1MjNzaHVOSjFRTDZacWtzc0I4?oc=5\n6. 【招牌赛事】终于等到这场土超信心满满！！\n   → 【招牌赛事】终于等到这场土超信心满满！！ 捷报比分网。\n   捷报比分网 | 2026-12-05 13:46\n   https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVjA4LU95cUFucnFCM2xnbEFMd203aVZEX2x6X0FMaWpmWFBVdzRWYVR3ZXppZzd3dG9JVTRhcGp0aDViZ0dMaXhaWGxzbDFYSnA4?oc=5\n\n【政策-体教融合】\n1. 国家体育总局科教司一级调研员隆...\n   → （该源未提供摘要，点标题看原文）\n   体育总局-信息公开 | 2026-12-06 08:35\n   https://www.sport.gov.cn/n315/n20001395/c30213405/content.html\n2. 全民健身场地设施\n   → 全民健身场地设施 北京市体育局。\n   北京市体育局 | 2026-12-06 01:03\n   https://news.google.com/rss/articles/CBMifEFVX3lxTE9vY2hsWFFxTDhlWG9UYmRuR3I4RE1pVGtHZUc4UWNwUzVfbTMzUWtEQm1ZMmtrUGlzQVRBekVhdFdtWVFnTktBQWdESXhmeXhfTUFKa1Fjc2hGNmdJNUdWUzdkRnpadnVFY1hBaWRjWmM0RU9PSl9KaVVrMXA?oc=5\n3. 2026年海峡两岸暨港澳地区群众体育系列赛—匹克球赛在厦门开赛\n   → 2026年海峡两岸暨港澳地区群众体育系列赛—匹克球赛在厦门开赛 东南网。\n   东南网 | 2026-12-05 21:41\n   https://news.google.com/rss/articles/CBMibEFVX3lxTE85NEJNWXhWU1UxMzFiLTZjby0yRXNqUWFWVlJiSUwyS0ZxNUsyajVHVVRUV3U1Vk1FSHFKOVZuajQ1N1ctSjZMSFowTGdXbjdRd3FFOUpHOXhhcHR2RV9QR211YkU2blI4RHprTg?oc=5\n4. 超200支队伍参与 2026年广州市中小学生篮球比赛闭幕 - https://xxsb.gz\n   → 超200支队伍参与 2026年广州市中小学生篮球比赛闭幕 https://xxsb.gz-cmc.com/。\n   https://xxsb.gz-cmc.com/ | 2026-12-05 20:53\n   https://news.google.com/rss/articles/CBMihAFBVV95cUxNWloycUh4SnNFLWhaNTJaaDZZY29QWnRLVGNzQlh5UlRFU1NzbFhCWWtJODNJRGV6Z3NVNmxVaVZUZGlDdHZfSlFIdjRtWFRrWUxBdUNkQ2Q2R0JZVmR0S3NKVXV1UUNNV1BIdWNDVEpybW9ITjJMaVp6RHJhc1FLZHJ2ckM?oc=5\n5. 运动会+博览会 这场智力项目盛宴在杭州开幕\n   → 运动会+博览会 这场智力项目盛宴在杭州开幕 杭州网。\n   杭州网 | 2026-12-05 19:51\n   https://news.google.com/rss/articles/CBMifkFVX3lxTE1zNlV5VnMwUnZRUGQyZ3IwdWJmTVRtS0JsQlYzMkxFUTN0dXdLbFl4TXVXWWt3enZNOVhQMHhDZTgtSnBWNkhQdXRWVlltWXNHY2h4R2k5ZG9JSGJKbnVqYWVIRWV3R0dLZVhaVVhFekdGRmxVQWJWSlpJdnF4UQ?oc=5\n6. 【记者小何】中办、国办联合发文！明确要求全面实行中小学生每天一节体育课！\n   → 【记者小何】中办、国办联合发文！明确要求全面实行中小学生每天一节体育课！ 湖北日报传媒集团。\n   湖北日报传媒集团 | 2026-12-05 19:03\n   https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RREktTHlPVGZ4VlYybzRnNmZIWWRWeHVrbnd3WUYzWUh3azdUWFZPTW9Ec1pTU24xX2VQamRFdDk5ZGpvQjY4RXl0ai1aMjJoZ2dVeHlucE0?oc=5\n\n【经济-产业数据】\n1. “超级体育周”三赛齐发 北京以顶级赛事矩阵夯实赛事名城建设\n   → “超级体育周”三赛齐发 北京以顶级赛事矩阵夯实赛事名城建设 京报网。\n   京报网 | 2026-12-06 08:10\n   https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yeWFfZ0lYQTAyaGE4U0N4V1VkNVJTY2FhUHR3THNBT1pScF9STmxJSWVXYmllWU5nOUhQbWJJN1JNQVExR1I3bWZDbkpPU0RlZnRMaU55RmNYUEp0MVE?oc=5\n2. 从商圈跑向公园！深圳市户外运动系列活动启动\n   → 从商圈跑向公园！深圳市户外运动系列活动启动 Sohu。\n   Sohu | 2026-12-05 23:19\n   https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlZubVlDMWtuZU5CS2lTX1FUWE9lRUR6SUZmeTE0MnptM0FxSVNaQUFtYUZDVElaZ2Y0Ny1vc2V4MkRNQU5ucS1KVElmc1U4eXJDRUpybTJ4NlBQTnZXNUFXdFBoS2dkTEtId0tOQWlnT1RGLVhleGRvekJuamlFSm0xVUV0UkZxeFVtWg?oc=5\n3. 不止冰雪赛事冠名，长虹用AI打通赛场竞技与生活热爱\n   → 不止冰雪赛事冠名，长虹用AI打通赛场竞技与生活热爱 微博。\n   微博 | 2026-12-05 22:59\n   https://news.google.com/rss/articles/CBMingFBVV95cUxQWVYyZHlUZks1UUlocjNPYXk3dmZkTEJIU0dheWtHQ2Frd2xUUjc2akVTb3lqRGZmNVJTb1RsVmZVUnYzR3N3YnhqNGlOTFk4S2luc3lYS1E1TE9NVkprRk41UVNiZ2syZGdBQ1d1RW9hYUpXVlJ1NjFweFRwR3F1LUlZazMyOE5iSmhla1ZhdkdTRmFKNVcwMGJXTVhIQQ?oc=5\n4. 特写：武汉户外运动正当时\n   → 特写：武汉户外运动正当时 新华网。\n   新华网 | 2026-12-05 22:29\n   https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZGdxTXNXMzBudktOMUl0bzExX05VaFZLQUhwM1VoZHJram94c1h2Z0lRUUxwQjJ2amdsWmk3Vi1iQjdwaWpwV1VRMWFjaDFDSkY5MzBBeUN5R1F0R2RMbEhqX1lPOTRzMEM0VUx4THNFX082?oc=5\n5. 足球点亮盐都夜 自贡13个“第二观赛区”同步燃情\n   → 足球点亮盐都夜 自贡13个“第二观赛区”同步燃情 自贡网。\n   自贡网 | 2026-12-05 21:33\n   https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwNXVxVWFLR0JXVWF5SXA1OXBMNGtncmdQdThGSWRwYnktS2xTX0Q4RUtlSTRic0pfQ2pRa0lfWV94RWVrUkR6THFPcjhVaXFBRXc?oc=5\n6. 北京一周连办三场国际顶级赛事 「双奥之城」释放赛事经济活力\n   → 北京一周连办三场国际顶级赛事 「双奥之城」释放赛事经济活力 Dosya Haber。\n   Dosya Haber | 2026-12-05 21:14\n   https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zRzJ5Q1BJbTNEVlNmb1hnVDE1ZExBdEsxa240dDZlMF9kbUNrZnpKeWlzb0ZnS3dUVFgwU3JYMng0b0psLXQ2NEF6OXBtTGY1S3Y0S05PeWdieWFyaFpmZC00R2c?oc=5\n\n【深度-行业】\n1. Indra Sahdan 希望通过新的社区五人制足球计划发掘未来的“雄狮”进球高手\n   → Indra Sahdan 希望通过新的社区五人制足球计划发掘未来的“雄狮”进球高手 The Straits Times。\n   The Straits Times | 2026-12-05 12:23\n   https://news.google.com/rss/articles/CBMi3wFBVV95cUxObXE3ZzUzX0RfN05fdjd4dkc3S3k5WWpGUFhsOHh6S0pzVWhfSWgxUzlZVER5Z0VMcnR6VV9ST29rWkNlWEhMTGlURFQ3MjZKaWU2bHdudEM0bVZZVUdDT0J2Qy1SU09lbGpqckNIc0Ntd3NtQzY2VFlCOG93ZlEtXy04TURnRkhlanNZd2Q1blEwaWk4MmZhRlVDcjh3NW51RUhEOE5YOVhVMTdNd19seXpJNi1fZl9ZUjlQaU81akNSaVN3a3doWlRVWndjLTVMOFlhMjNRQmY5QXp6QXQ4?oc=5\n2. 安迪·波罗伤退，大学体育半决赛受阻_足球新闻\n   → 安迪·波罗伤退，大学体育半决赛受阻_足球新闻 懂球帝。\n   懂球帝 | 2026-12-05 10:18\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUTUdHcGdoS21xWkdaSzV1RGszb2JFOVlXd1YwdFliOWVqVFpKZUpscVVKekJtTExmNW9KU2ptYUFrYy1hQXM5R3FDZHFMQQ?oc=5\n3. 马德普拉塔大学生电子废弃物平台获黑客松亚军_综合体育新闻\n   → 马德普拉塔大学生电子废弃物平台获黑客松亚军_综合体育新闻 懂球帝。\n   懂球帝 | 2026-12-04 23:37\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3cFNCRDFXR2dMLTE5VGs2RHhBSHRvYnNVZk5ZUmpRZTg1ek52T1ZGdkVyTVdxY2F5cUhsMHp5N3pQSG0zaHNLLWVFUDQ1QQ?oc=5\n\n【综合-资讯】\n1. （体育）田径——U18世界中学生夏季运动会：女子铅球决赛赛况\n   → （体育）田径——U18世界中学生夏季运动会：女子铅球决赛赛况 Sohu。\n   Sohu | 2026-12-05 22:53\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVlSNV92WWdCTXVRajZBQnA5Q2lZTnhPU3RDNHJwdVlWcnlmTGFxeEMzSVJ3ZTZaQ2t3SWJkbUFjOF9RV0pLTUVDdzMzb0VKZHI2Wl84TjlZSnVCZklJOWl4YkJpbU85cm9QNzVXLVpWQmI4WVQxMV9ZaG9xMktLU1VFNGZaUTdB?oc=5\n2. （体育）雪车——世界杯因斯布鲁克站：男子双人雪车赛况\n   → （体育）雪车——世界杯因斯布鲁克站：男子双人雪车赛况 Sohu。\n   Sohu | 2026-12-05 22:52\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVJHMUlFZlpoTVhXVFdtdGZ4WTJkMGtldldSejVNRFVuWmVlRHBjbTUtbmRPenkxcXE4dldKQ05vVXBvVi1UWnYzd3lESXdOSkcwN0QyUHhVRlh5MzZOZjZTOUs4LS1wV3piN3V2QUFUWjl5SjBDZ2NaSUhpQmUyVjQzNFEwTXR4?oc=5\n3. （体育）单板滑雪——大跳台世界杯：女子组决赛赛况\n   → （体育）单板滑雪——大跳台世界杯：女子组决赛赛况 Sohu。\n   Sohu | 2026-12-05 22:09\n   https://news.google.com/rss/articles/CBMiUkFVX3lxTE56U084RUpzTVVEUjJmcExtbGlHMFZZMjBNQ1BTQjF4ZEstUmNWRm5KWnV1TjdJdmpEMUhaTzNzYTQ3bnFaT285UWYwcTFrbWtjU0E?oc=5\n4. （体育）游泳——短池世锦赛：男女4x100米混合泳接力赛况\n   → （体育）游泳——短池世锦赛：男女4x100米混合泳接力赛况 Sohu。\n   Sohu | 2026-12-05 22:03\n   https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fQUQ2RlFtTDBfYmZyenFtb1Y2djdCV1dOdUpMdU5uVV9PV1RJXzVVUGY2dGRwbnZWbjdiOG8zV3VjY045cnFPN0pBdEh0S0hhYXc?oc=5\n5. （体育）游泳——短池世锦赛：女子400米混合泳赛况\n   → （体育）游泳——短池世锦赛：女子400米混合泳赛况 Sohu。\n   Sohu | 2026-12-05 21:07\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjR2aDdlVDJ0SS03YXlmcjRwNk5uaTBQNlVhaWVnWnloZ3pudUc4SDlxaHVqS3RwVXlXd1JYdzBfSjE5NlU3RHEtZmpDMmlCT1AxUWt5V3ZVZzg1SGx6aGxJZFVTRzVXUER0aTM1c3FHOWsxZ2pzQ25KbEkzeklDek04NFp0UmYt?oc=5\n6. （体育）短道速滑——世界巡回赛（北京站）复活赛赛况\n   → （体育）短道速滑——世界巡回赛（北京站）复活赛赛况 Sohu。\n   Sohu | 2026-12-05 15:42\n   https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZVExCb0lxekdvVzZLUjZqUTNSZEwxSWRMbW5pM1MydlpiWTBmRnMxU0FBbkg2b2ZwRUJMemNnbzNEUXpROTd2MHdGTjY3dHBwa0E?oc=5\n\n----------------------------------\n由「体育教育破壁日报」自动生成，无需人工干预"
+ "text": "体育教育破壁日报  2026-12-07\n==================================\n今日共 28 条 · 八类信息壁垒全扫描\n\n【规划-十五五】\n1. 今日数据精选：猪价十年新低后初现反转信号；多城马拉松赛事拉动消费\n   → 今日数据精选：猪价十年新低后初现反转信号；多城马拉松赛事拉动消费 上观新闻。\n   上观新闻 | 2026-12-07 04:29\n   https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HN0d0LUh5TGVmWEtvRjBOWDl3Unlaa2trci1BSVdYQWRPRkVXaWNKSV8wRmVJbmw1cS1UQVZiYUlSS2wwM1J0V1B0bkIxd0lENHd4TkV6RTFDQQ?oc=5\n2. 万村一心！2026年“农行杯”广东省“百县千镇万村”篮球赛中山古镇开赛\n   → 万村一心！2026年“农行杯”广东省“百县千镇万村”篮球赛中山古镇开赛 Sohu。\n   Sohu | 2026-12-06 22:02\n   https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXdEQUdvQkFpVFBraW5pX0ppU2JLWlQ3Q1I2R1A5OWVxSG5qMGw0RU5fTGN6TFBYLUFKaFB5blZtYmlZcGZDZjZyaXR0TEtBdGhFU2t1VkZfcEdjNWFkYmVXa1pVdW1GeEMzdlFFS0JtV2FjUUlhYTNlcHFyMzk5U183UFNkVXVLV3Vybw?oc=5\n3. 奥林匹亚预备队不败夺春季赛冠军_足球新闻\n   → 奥林匹亚预备队不败夺春季赛冠军_足球新闻 懂球帝。\n   懂球帝 | 2026-12-06 03:34\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CWnZ6YUpmV1F1WHNhTlJVbW14NTN0emhpdDVzc180NU44X1lzUXJpc2dDVDBPQTl6clhUQ056ZkNudTFMZjhMdE1nd2NUUQ?oc=5\n4. 瓦利德·萨迪在苏黎世出席体育场馆与安全委员会会议| 阿尔及利亚新闻社 - وكالة الأنباء الجزائرية\n   → 瓦利德·萨迪在苏黎世出席体育场馆与安全委员会会议| 阿尔及利亚新闻社 وكالة الأنباء الجزائرية。\n   وكالة الأنباء الجزائرية | 2026-12-06 02:47\n   https://news.google.com/rss/articles/CBMi-gJBVV95cUxPS0tZeXRLWXFhbE53OVVibzdpQzRKeGRGTC1XX1ZOMGFHSTJYU2NkRmhGUFRIcG52Nkg0WWJ6SXB2SWVucC1YczVJYWJoMy13Ri1udUFtRlE3b2RsZ1NoLUgzSV9NVXM2QXN6VGlrYjRvQU14bXNpR3Q1ckg2ZDZVY1U5RGV0U0d6ZFBsYVJyQnZRR3lwMjdId240VTh2dk1wM3A0cTZNWEdsajhVN2hfbk5VMUxXc0N1a1RuYkJtZGU5V2g1LUJKQkMwaWN0RkNqNlo3c2pGcHJKUXAxNmtMUFVkN3VIbzdhSVlvWHYzZUxhU2dSZUdpM21GeDVGd01jbmNDcVFwTER4bUZNa0xzLTVrU2dxR0lrTWRjcXUzUEYzczFVRnd1OXJMNlp2UHBtNXo1RU56RHlvUzFZNFlDYVd3bEYwRzEtV2djbUVfNlBWUUx6Z1Q3bGQzQ0pSX2FEaF9nQ0NHT3pjcUR2bFZtYXBfejU4bFN1bnc?oc=5\n\n【政策-体教融合】\n1. 《合作组建国家高水平运动队管理办法（试行）》答记者问\n   → （该源未提供摘要，点标题看原文）\n   体育总局-信息公开 | 2026-12-07 08:34\n   https://www.sport.gov.cn/n315/n331/n405/c28972066/content.html\n2. 体育总局 人力资源社会保障部有关司局负责同志就印发《足球教练...\n   → （该源未提供摘要，点标题看原文）\n   体育总局-信息公开 | 2026-12-07 08:34\n   https://www.sport.gov.cn/n315/n331/n405/c28934700/content.html\n3. 2026-2027赛季中国男子篮球职业联赛 北京控股VS四川锦城\n   → 2026-2027赛季中国男子篮球职业联赛 北京控股VS四川锦城 北京市人民政府门户网站。\n   北京市人民政府门户网站 | 2026-12-06 23:26\n   https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzJCbjAyU0drcEU2aHhSdkpRX1dmTVpKdEhPT3pjNG0zb3VpWnhmeGs3Si00SHRxOFRROEhiM1RuNTdDaU1ZRDlRY2NiMGpUNUg5em1jZDFSYWNWdExSSHlRUUVVRnVkb0FGVlNwdDA0Qjlad2ptalIyQ1I3Ql9SWA?oc=5\n4. 融汇直江・亲子同行｜150组家庭水岸寻宝，2026长三角亲子户外定向挑战赛绍兴镜湖落幕\n   → 融汇直江・亲子同行｜150组家庭水岸寻宝，2026长三角亲子户外定向挑战赛绍兴镜湖落幕 中华网。\n   中华网 | 2026-12-06 22:21\n   https://news.google.com/rss/articles/CBMibEFVX3lxTFBTQmZDbXdCRXl4UXJaUDB0ZERNV3NIU0xCUTlVb2hFSFc3ekZrUHV6WGxqaW1TWXU1Ymp1SjdwZE5pcEZsVUI1bTA2THBTMmZWdTB5RGNZOHRld0IzV2ZydldxN0MzWHVLZjJFbg?oc=5\n5. 全国触式橄榄球公开赛落子南京\n   → 全国触式橄榄球公开赛落子南京 Sohu。\n   Sohu | 2026-12-06 21:17\n   https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjVUQ203dmJrUzVCc0VseWdCOGxtWkFIV0Y1YzdGNGtYT1FnMjkzanZkbjBJRS12YjdIVF9hdEQ1MkR3RDVtcWVVS0tfQTk5a2kxNFJiNmZiRFdTeTd1QlhBc3U4d1lwR2RGX1M4N19kVVNiNGd3TzRZN0I0ajZfWjh1cDdiWER2X2N4WQ?oc=5\n6. 提技能 惠民生 2026年北京市体育局群体工作业务培训会顺利举办\n   → 提技能 惠民生 2026年北京市体育局群体工作业务培训会顺利举办 北京市体育局。\n   北京市体育局 | 2026-12-06 15:14\n   https://news.google.com/rss/articles/CBMihAFBVV95cUxNWHRGc3AzeUdxbFR1Y3Z6dTdPa0Q5NHBaUV9kOVYzUk1CMkJPR085ZGhOZ0RBbXJkVVNUazItOUFfSC1QM0FwdjktLVFTRlJwT0szbHhJRTNHYkVwZjBNd2YyM1F5cFBwSDNzREVyNC1Cd3JnRFFDdWlYNUpUNUNEWXNGNkw?oc=5\n\n【经济-产业数据】\n1. 体育搭台经济唱戏 京城周末观赛热潮点燃消费活力\n   → 体育搭台经济唱戏 京城周末观赛热潮点燃消费活力 Sohu。\n   Sohu | 2026-12-07 07:58\n   https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIVEJwMW1xQ0FfTE1tcnhSZFRiZEFKVjY1N1BscWVNamxmVnlwbmdPM05kTWVKYnBMeVo5WFpqUUhsWGJkdDZULXUzVnFJc2oxRFE?oc=5\n2. 国乒四连冠！2026年成都国际乒联混合团体世界杯在成都高新体育中心收官\n   → 国乒四连冠！2026年成都国际乒联混合团体世界杯在成都高新体育中心收官 新浪财经。\n   新浪财经 | 2026-12-07 04:29\n   https://news.google.com/rss/articles/CBMickFVX3lxTFBTN2d4a1B0VDN6QjhybFdXeTRBanp2RnYxQlQ3dzkwMEhkT0J0aUQ1bVlCN1JWa0pDRndDYVRRSzU3WkhCX3lLdWZFaU5ZaXIyRW5SNU05N0FFODdqWE5McU9zTGo5YkY3eHRvZEpMNUFJUQ?oc=5\n3. 马拉松“超级比赛日”收官：运动品牌发力，催热文旅商机\n   → 马拉松“超级比赛日”收官：运动品牌发力，催热文旅商机 第一财经。\n   第一财经 | 2026-12-07 01:08\n   https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlX2VXTzlYUktiZ2dGUmlJYlc0dlBOX3BXTWJTejNQMkctaXZiMXM3VXJkRTVYblFhQlkxU3NoeGN3REZqc3Y4TUREaXUyZU5W?oc=5\n4. 第五届中国龙舟大奖赛在顺德落幕，赛事市集激活湾区文旅消费\n   → 第五届中国龙舟大奖赛在顺德落幕，赛事市集激活湾区文旅消费 Dosya Haber。\n   Dosya Haber | 2026-12-06 23:10\n   https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3bC1SbmpiTmloTmsybmxlaDdGOTMzOVFXcDhZVGYzdlI0QU5EWjRpZFZrTUlsRGw3U0lDS0k5dlJxdVc4MzVYb2kwMlo4Vk4wcjE5Y1dQUmc4RXI5QTBMcG5WOGk?oc=5\n5. 世界泳联主席：运动员们被照顾得很好——短池游泳世锦赛五个比赛日27次打破世界纪录\n   → 世界泳联主席：运动员们被照顾得很好——短池游泳世锦赛五个比赛日27次打破世界纪录 中国日报网。\n   中国日报网 | 2026-12-06 18:29\n   https://news.google.com/rss/articles/CBMifEFVX3lxTE1QWXNZQ3c3aEl3NTJ1Y2wteGdFa0ZiaGxGNlpGMGY2TFBaVTJ0VjgwRERqdEhRWWFERG1OaFprN2pKZzV5VkZSZm45X0pYcmYyMXpiYWVhS1FyVE9kNjdtSUdWT3M1aGhXa2lVd0hSTEU1c2ZnX2x1Q0ZxRTk?oc=5\n6. 一周三赛，“超级赛事周”彰显北京赛事名城实力\n   → 一周三赛，“超级赛事周”彰显北京赛事名城实力 新京报。\n   新京报 | 2026-12-06 18:18\n   https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TVExFc25wMUFmZ0lXS3BUZ01SY29TM21fNUZGNEZUeFVGYlFBM1BHV09PVU1IaXdLOU82ZGNJS1FFMVR5S1ZramZRX1NNVlBid0V5c0FuX0ItckVxNXR1ZVI3WUE?oc=5\n\n【深度-行业】\n1. 蔡崇信以体树人校长计划名单揭晓 多位体育界元老为体育教育站台\n   → 蔡崇信以体树人校长计划名单揭晓 多位体育界元老为体育教育站台 新浪网。\n   新浪网 | 2026-12-06 18:36\n   https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmdXTlJvZElZNG9YMFdmNTFNYzdvUEVWTTBWMWN0UjJmYTVtOVpuU0VFdlBoWU85TGRWOUhfdm5GbTRsbTYtdkp0VklINjdlemdNQndTVTVBd1BLMDB3TS04aUptLXFSZFFmSlpLaUxtVkR2Q0FZblRYeHZHUUpLOWtlTmk?oc=5\n2. 利马联盟新建VIP包厢，能否供大学体育使用待批_足球新闻\n   → 利马联盟新建VIP包厢，能否供大学体育使用待批_足球新闻 懂球帝。\n   懂球帝 | 2026-12-06 13:33\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wek1JNkVrTHc2VGl2SUdVSk5BUU9CSXBua1lSdGZhbzlybVRtbUx6c00yb3JzNWhKR0VIcmhCYW00YlVBWjdENnFhcndyZw?oc=5\n3. 阿利安萨利马3-0胜大学体育 夺排球联赛三连冠_综合体育新闻\n   → 阿利安萨利马3-0胜大学体育 夺排球联赛三连冠_综合体育新闻 懂球帝。\n   懂球帝 | 2026-12-06 13:33\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iQVd1YUh3WVJ4aUdTZmJoV2drX250TXl2eHNhcTB1bHR6bzI5RTZNYjc4Um1TVnFjQjd2Y3ZsM1ZUQlZOcEtBM2lQZFFEZw?oc=5\n4. 坎托劳1-0胜大学体育 夺秘鲁U18冠军_足球新闻\n   → 坎托劳1-0胜大学体育 夺秘鲁U18冠军_足球新闻 懂球帝。\n   懂球帝 | 2026-12-06 08:46\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZLXJHNlBqUHI4cnFpeko2c1FORTE5eDVydnZKSlEyMEp6a05rd2hxQWVCNHNsQjNFdC0tSmpDZTV4N3JUeTF3NmZtLWVhZw?oc=5\n5. 免费直播nba_免费直播nba在线观看_免费直播nba在线观看无插件-咪咕体育直播\n   → 免费直播nba_免费直播nba在线观看_免费直播nba在线观看无插件-咪咕体育直播 泰伯网。\n   泰伯网 | 2026-12-06 05:22\n   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TdE9mZmIyMzdNckNSNmhLWmdiLVlkenkzdmhKbUNna1FLZFVnNmdELVZKZVUzQUQwYWRFb0RERXJ0OHo0aHdkSTFnZWJiOWYwT3Z3OGxoV1otc3ZVU2w2bzNwVFVVWUU?oc=5\n6. 大学体育宣布科尔索离队 结束九季效力_足球新闻\n   → 大学体育宣布科尔索离队 结束九季效力_足球新闻 懂球帝。\n   懂球帝 | 2026-12-06 04:04\n   https://news.google.com/rss/articles/CBMiTkFVX3lxTE83WG9zQ180UnFxSm1tbktISVF4eDBRS3pQYjVjXzRoNW5yVWFvVFN4THUzRDhYaUxVMzdIQVFZQngwaE9LTUZ6ZnJreHRaUQ?oc=5\n\n【综合-资讯】\n1. （体育）赛车——首届国际汽联跨界拉力世界杯印尼站决赛赛况\n   → （体育）赛车——首届国际汽联跨界拉力世界杯印尼站决赛赛况 Sohu。\n   Sohu | 2026-12-06 22:23\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmNrOFotaEF5bHE0NEl6WnlPQXdXaWJGUUw4Q1hHYkp2QUIwUjNGbTRfcHdEVTBnRlBVY2RJOVhxRFRFaWxmclFhMU1RZDE5aC12MFFVZmt6dzA2VDU1bGdLM0t0NXBTQjNOaEZUZ3V1VmNDR29EdTZWRXJsMmlNM0Y2M1pOS25Q?oc=5\n2. （体育）游泳——短池世锦赛落幕\n   → （体育）游泳——短池世锦赛落幕 Sohu。\n   Sohu | 2026-12-06 21:50\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnBGMDF6QWsxVnZ0ajRsUU44Q3pRcDdHOUtHNUNCakZlekRqVW82U1VWQVBxMEZJVUR0VWF3YUEzU1NvZDhaY0d5RWI4cURpUVJ1YkJNUkc1UXFmLWZrQ3F2UVFuQjJfSUcwSW9fdjVhNHJ3czc5LTdtWnZud3hpY2ZndmI5RFZP?oc=5\n3. （体育）短道速滑——世界巡回赛（北京站）：女子1500米决赛赛况\n   → （体育）短道速滑——世界巡回赛（北京站）：女子1500米决赛赛况 Sohu。\n   Sohu | 2026-12-06 20:21\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHRSZGVqaFd5UWYzZEpiUkE4NE5CLXJJcmNjY2Jsa0dEOE9vOTRFVTIyNmF1RHFJR2xMRHRzZU9idVZWQ3Z0ZHhPdFZCdzg4eGFpTDhZTjF5MGVIQ3p3ZjltYjJ4WmltYUNXS2VZWlJ6aTFoZTZjX1NCU1pRNU52d1h1ZFFHSjZz?oc=5\n4. （体育）游泳——短池世锦赛：女子200米自由泳赛况\n   → （体育）游泳——短池世锦赛：女子200米自由泳赛况 Sohu。\n   Sohu | 2026-12-06 19:28\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY05sWGJXNmFkUHRNdi1sUGhYODdCaWZrLS1UYVVyTDhaZ0c3RGVqTk9aNVZJbXNhd2lta0hQRWJHVUtZZC1ZOEdtdXBLQmVrMFhzam9MYWZMbXoxSUE0T0hnT0UzV3d0bTU4UzlJeDFfX3dfYVkySjViNTg1S3h2YUI0ZjZmNDhW?oc=5\n5. 中国与巴西期待深化两国学生体育交流\n   → 中国与巴西期待深化两国学生体育交流 Sohu。\n   Sohu | 2026-12-06 18:01\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxOek0taEVjb3laMFZqY19aYV9CTzlFSUlkVTRxSnd0YnM5aGtEZkpxQjhSS1ZaTGloaGkxckgxdWx4Z2ZzSnBybkxlMjhvTkEwcktaNW9UVDdkbGdMT3dEcGNsbGN6Z0ctRlowd25QZGVVQWZiOHlSR0h4bUVYTWdDZ0ctYnNPVkgx?oc=5\n6. （体育）马拉松——2026上海马拉松鸣枪开跑\n   → （体育）马拉松——2026上海马拉松鸣枪开跑 Sohu。\n   Sohu | 2026-12-06 11:27\n   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXJCUTd3eTJtSlJERnpRbVU0ZTI2Mk9za0FxcWxieHEzRGg0dWdYbks5aFpkVEhQcnpWOHhIZDNSdk1xNTBHREdOZmp0Y1J5VnMzWUxtekRSTXVrWlEtUE1mMU9yTGthanNhX1V1eURfY2NKWkZaeHVfU2ZGOFFvR1lQeXdYdDJt?oc=5\n\n----------------------------------\n由「体育教育破壁日报」自动生成，无需人工干预"
 }
