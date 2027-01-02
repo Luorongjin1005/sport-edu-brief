@@ -1,120 +1,126 @@
-# 体育教育破壁日报 2027-01-01
+# 体育教育破壁日报 2027-01-02
 
-> 今日共 **26** 条 · 八类信息壁垒全扫描 · 自动生成于 2027-01-01 12:16
+> 今日共 **27** 条 · 八类信息壁垒全扫描 · 自动生成于 2027-01-02 11:50
 
-## 规划-十五五（6）
+## 规划-十五五（2）
 
-1. **宁夏发布“十五五”体育发展规划 到2030年人均体育场地面积达4平方米**
-   宁夏发布“十五五”体育发展规划 到2030年人均体育场地面积达4平方米 中国新闻网。
-   `中国新闻网` · 2026-12-31 20:39 · [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PN1V4RHhDaXhRaUtLSE9mVjNvb3REWnFVNU5JMU5sOHhYckcyYmF6RUd4d2RucjFBQU0wejJidUtfVWt6YkJWa3NuTjlTbG4xSzJEVEdMZzhLdEdONGNIbDNaOGZKWHA3?oc=5)
+1. **创亚运会历史佳绩 2026河南体育十大新闻发布**
+   创亚运会历史佳绩 2026河南体育十大新闻发布 央视网。
+   `央视网` · 2027-01-01 22:11 · [原文](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hTlJIZENTdlZfajU4Y3JlcjFvMzVqRVAxMXJjdkdSMkhLZHY4N2E5ckl5SVBsWHZsWGRpSjFyZWx3NGw0MjVaTDhMSlBBM1cxN2NRMlh3NjhDSE51QWcxZ0pKV1lUTlY0bWhCTXNTbXhRNU4tWTNMbjBB?oc=5)
 
-2. **10大演讲3大论坛！1月7日体育大生意年度大会议程公布**
-   10大演讲3大论坛！1月7日体育大生意年度大会议程公布 搜狐网。
-   `搜狐网` · 2026-12-31 20:37 · [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGthcERiSGNqT1ZTUmExQTNRc1ZmUlBDRlIxdEE0UGhFUHZJMml1ZUJza0FnWWxmdmhkQ0gxa2J6SDRqU3FnQTNfVlk1eWRCLWRJVDBZYVowU1FsbjNBcXVUYXhyQWJLWkRHVlJ1VE9vN0dCWHU5clBmMFNPSkp2NWI2T2w3ZDY1?oc=5)
-
-3. **打造世界体育名城，激发城市发展动能**
-   打造世界体育名城，激发城市发展动能 南京市人民政府。
-   `南京市人民政府` · 2026-12-31 19:44 · [原文](https://news.google.com/rss/articles/CBMickFVX3lxTE5zSkFwdm5sNFpXX01OQ2xMTmJ0M0NMT3FRZU5mdzdKZlpRVDNYemdmS1libXRJN1JtclJzSmljQkRSc19iU3NNT0ZKWlVBTkZwVHdGMlBQUWNLMGE4Rjg0RUVXalJvcnZINDhFR3d2WWE4UQ?oc=5)
-
-4. **述评：从亚运赛场到街头巷尾，浙江体育书写双向生长**
-   述评：从亚运赛场到街头巷尾，浙江体育书写双向生长 搜狐网。
-   `搜狐网` · 2026-12-31 18:17 · [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1IzV09WMEVyRTFUdHFack9sMXdhU2JKN3RhcUJhcVlYZmZQVnl4dXYzdzJPMXFLVzFfME1CVnd3TWtqelI3ZVZNYTRaUUNCMnM5ZExzRGllSzBXMHBuMnlRbEl6Y213SHFwOXN3OGpPejVOMUMtMVJPZGhZNF9nNXpjT09wZnJ2?oc=5)
-
-5. **体育总局出台纲要治理饭圈乱象，孙颖莎备战洛杉矶奥运获场外保障**
-   体育总局出台纲要治理饭圈乱象，孙颖莎备战洛杉矶奥运获场外保障 新浪网。
-   `新浪网` · 2026-12-31 17:51 · [原文](https://news.google.com/rss/articles/CBMickFVX3lxTE9zMXZEZFJIVXNSQ29WR0I2eHlEa0tDZ2FBbkw0LXJvUnJtcXJzNF94RzkyYnByRWp5V2JnWThKeFpPWFRtbllyV0VPQTVIQ2RNUHNzeWRXb1ZXMm5ITHlaNlQ1NjhKYjRLekxsRWk5bGpxZw?oc=5)
-
-6. **十大新闻见证河南体育2026精彩答卷！**
-   十大新闻见证河南体育2026精彩答卷！ 央广网。
-   `央广网` · 2026-12-31 17:21 · [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTFA2T1k0VE1GLUJIajNrYUpCaGVMYTJRdlVsakZrOFRDQ0FlQS1NT1hFS0dMTE1idllsUWlFTDdVQkttODlzUlJVSk1lYnNSMWQxTk9sTnlMNHROU2tqV3Z1RW5aWFdvUkNETmZJZkR1bmI?oc=5)
+2. **全国新年登高健身大会 丁宁宣读全民健身倡议书**
+   全国新年登高健身大会 丁宁宣读全民健身倡议书 Sina Sports。
+   `Sina Sports` · 2027-01-01 16:06 · [原文](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMEplOWE3bUpQT0hncDZKYjAxU2JJMG8yaWxndEJrMXFNQV9tYkx5TWdMTWpmb0lkR1BweUdsazRrV3ZzVHlRcF9GOHd0X09tbnlvbkYxZERhMVNmUzA2V0pVN3VYWEtyTXpWQTQ3cWFUSE9EdmRlay1tUHliRWRHVXlUbkg1eS1FVEhz?oc=5)
 
 ## 政策-体教融合（6）
 
-1. **体育总局召开岁末年初安全防范工...**
-   （该源未提供摘要，点标题看原文）
-   `体育总局-信息公开` · 2027-01-01 12:16 · [原文](https://www.sport.gov.cn/n315/n20067006/c30283609/content.html)
+1. **严禁挤占体育美育劳动课程！《沧州市中小学健康学校创建工作实施方案》发布**
+   严禁挤占体育美育劳动课程！《沧州市中小学健康学校创建工作实施方案》发布 搜狐网。
+   `搜狐网` · 2027-01-01 17:53 · [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNcllNOTEwWkNlZEtTS19fajNHSnJIRmJTOVZKT3g0V2s1c1VyR21DNllzWC1BVkEtWTFndG42bHk1Zm1jd0xaMHJGcDZvbEFfay1fWnptY1dkOXJybE5HOFNWeXNoczIwU1VFcU1ELVYxMWRYU3VhYmxxZXp3RFJ4OGVsSXdWRnBuZ1RvYg?oc=5)
 
-2. **各地体育系统踔厉奋发久久为功 让体育发展成果更好惠及人民群众**
-   各地体育系统踔厉奋发久久为功 让体育发展成果更好惠及人民群众 国家体育总局。
-   `国家体育总局` · 2027-01-01 07:55 · [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE84YW9qQ214c1RHVmFKeFhjNjFsQTRtb1FNbE5ubVhZZm50QllFREpSQ3M0RkU1b3RkVVhidVBOOGFkdUlXRm5KSmZ3bGd3MjRGOEhtd0NpZkY5ZkpodWV0RlZFLXVJQWwyRGtpcXg5VlVxTUd4anc?oc=5)
+2. **以学铸魂强党性 廉洁护航促发展丨省临洮体育训练基地开展12月主题党日活动**
+   以学铸魂强党性 廉洁护航促发展丨省临洮体育训练基地开展12月主题党日活动 甘肃省体育局。
+   `甘肃省体育局` · 2027-01-01 17:06 · [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iWThHNkxwVk4yT09GeDdtNkJySEtTR3dnN0hZYmRPeFF4OFowQzlfdW1aS2RNMlVSQjVqSnUzdi1mV2diTWpPaElFUzNEUmJTTktGSExmT2ZFVksxZlNpYzZPMUl0WnJJN0E?oc=5)
 
-3. **国家体育总局群众体育司**
-   国家体育总局群众体育司 国家体育总局。
-   `国家体育总局` · 2027-01-01 00:11 · [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDMWx2UmdZUm93TmRyU083WjloZWktUUZuSGkwcm52REFUX2xtRjdPMWx6azFXMjFzYWtSWDZMdjFlejFPSEsyak1uaHBmWHM5TUNud1V5Q3owRXZyWGQwSDNKYm9ORU1s?oc=5)
+3. **成立体育类民办非企业单位批复**
+   成立体育类民办非企业单位批复 杨浦区人民政府。
+   `杨浦区人民政府` · 2027-01-01 16:15 · [原文](https://news.google.com/rss/articles/CBMidEFVX3lxTE9iTHIyU2NvMUV1d3I0RTFSV3RqakcwdjlYOWVOZ1dENUdpdVA1NVk1TG1MdWdUY1lmNGRqLTBUTUczbndUOEZhLWVBWTczeFY4OTlLMXc5NFhYNEw3WFFMalJQb0JGbDR4cHk5Wm40ck9LVkNl?oc=5)
 
-4. **南山区宣传文化体育事业发展专项资金管理办法**
-   南山区宣传文化体育事业发展专项资金管理办法 深圳政府在线。
-   `深圳政府在线` · 2026-12-31 23:50 · [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFBwWW1oZUtJeVMyZDk4aEpCTkdNQlVISEhfS1lyT2JpeWt6RzJiaEE2Q3J6M2dGQ1JZRjJNcFVHR0RQdjVxbmVyaE9IMEtRRGdiNjZ1cVRjMXpzaDZ4Mi0ycnQtZXJBLTkwa0pZ?oc=5)
+4. **区领导实地调研元旦跨年夜城市安全运行情况并慰问一线干警_政务要闻**
+   区领导实地调研元旦跨年夜城市安全运行情况并慰问一线干警_政务要闻 上海市奉贤区人民政府。
+   `上海市奉贤区人民政府` · 2027-01-01 14:59 · [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KYXpGVnBDLUJFQjFjalVIdHBmbHVMWm9kN2JfT19RZWtsV0kyZk1rbmJ2Zzc1aHNrM004ak1VRDBYbjluMzhrWHRON2VoVXVpeWxKSm8xU3F5dENwUnkyMTZXWQ?oc=5)
 
-5. **全国第二批优秀体育文化作品发布活动在京举办 评选出优秀作品200余件 广东21件作品入选 总数居第二**
-   全国第二批优秀体育文化作品发布活动在京举办 评选出优秀作品200余件 广东21件作品入选 总数居第二 中共广东省委港澳工作办公室。
-   `中共广东省委港澳工作办公室` · 2026-12-31 19:36 · [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE45akdSMFR2cDdZWGpoZHBXWGFCQWhOSDhCRkZPZ2JlbFZUR0M4TmdkSTFFcEFlMzIxV2I1STBqQjRzV3N5M1JYR2EydmNLOGlVeVpIdlpmeF9Jb0o4OGMzd0trLW5tQ183Vndr?oc=5)
+5. **三大球表现引发担忧！吴梦洁后江苏女排边攻乏力，任此态势将难以为继**
+   三大球表现引发担忧！吴梦洁后江苏女排边攻乏力，任此态势将难以为继 搜狐网。
+   `搜狐网` · 2027-01-01 14:03 · [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVFl6eTZDZDN2cWI0RWxzZzlNMm12NldZOUJNNm1MdFoxUldzUEFsRUNsT1ZpdGxQY2NvU3JJUUs3N0VEYW81TEZpR2lSTFJCaTBhX1Nad3VmTk5ONmlwVXh6N095OThWMDExNmFVdjIycUNFSE5ieXk1c0NNOFh0eGJqcExxN0daN3F6Yw?oc=5)
 
-6. **绿茵逐梦，正式开启｜唯嘉贝高·第六届中国青少年足球联赛湖南赛区（衡阳分赛区）报名通道已于12月31日开放**
-   绿茵逐梦，正式开启｜唯嘉贝高·第六届中国青少年足球联赛湖南赛区（衡阳分赛区）报名通道已于12月31日开放 衡阳新闻网。
-   `衡阳新闻网` · 2026-12-31 19:28 · [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mTU1kVnI3VFBQdkVzZEg3bEltd0dkMlI0MUFldXdyMkFLZmlPZWM3YjQ0b2hpLVd0S0ZiR291YW1MQ21DR2JRN3RSRllVU3g2OW5iU1lYYl9IaWdqYzBGdm85VkY?oc=5)
+6. **公益体彩润陇原 全民健身谱新篇——甘肃省体育彩票助力全民健身事业发展纪实**
+   公益体彩润陇原 全民健身谱新篇——甘肃省体育彩票助力全民健身事业发展纪实 甘肃省体育局。
+   `甘肃省体育局` · 2027-01-01 10:44 · [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYlBwLUowNFY1eDRkRTExZ1VXQlF5TVk4SHk2UnUwWnNGNXU2SzJnNUJFMTR2TnFZMVpfcmlLNEVabUVTWDdCNDJpeWRLRk9ORDNJT3Y3eUJHcTVhMzFiLVZZcGx5cWtCOVE?oc=5)
 
 ## 经济-产业数据（6）
 
-1. **2027，你对中国体育有什么期待？**
-   2027，你对中国体育有什么期待？ 新体育网。
-   `新体育网` · 2027-01-01 12:03 · [原文](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zcWFvMmVWa1VkMVNfbWpBYWM1bnZfeEgyQWNyd2w3ZzdZbS14ZlFQdFludnY1QkQ2VmlBMnJ4RDJCVzJNOVFMNlY4YlZvTEV1dmM2MDVsYlNDRG13SGM5TmdVeDhiWGVpbDlSZ3dB?oc=5)
+1. **连云港发布赛事经济三年行动方案，力争三年培育1至2个国际级赛事品牌**
+   连云港发布赛事经济三年行动方案，力争三年培育1至2个国际级赛事品牌 ThePaper.cn。
+   `ThePaper.cn` · 2027-01-02 10:59 · [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBb1dGLVhtYU90RzFadHlBV1JvTjB6Q0VIZEY0SDdGV3BFZEJDakN4QVd3TnN6TXZkbkFiTFNXQjMtSldwSnVnUTRNSlA4TkMyZ0p2Q1h6LWkzWkRKQ3NYYw?oc=5)
 
-2. **共创美好生活 让运动健身蔚然成风——全国群体战线砥砺奋进扬帆起航**
-   共创美好生活 让运动健身蔚然成风——全国群体战线砥砺奋进扬帆起航 新体育网。
-   `新体育网` · 2027-01-01 10:18 · [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE9FSkVIZDNMNlpaR1VkTEdldzFrbndHUWpfYUIydkU0MndFSnUxRk9oMVNBSEFSbFZMeGdFUHFoaDJhOUx4WktUdGZGcmFqWlhhU1ZRbHN2VzBzRGIycFdHWHJYS3lGZWxVX2RUUlhBazE?oc=5)
+2. **连云港发布赛事经济发展报告，擘画“营城”新蓝图**
+   连云港发布赛事经济发展报告，擘画“营城”新蓝图 新华网江苏频道。
+   `新华网江苏频道` · 2027-01-02 10:17 · [原文](https://news.google.com/rss/articles/CBMidEFVX3lxTE1mRHBWSy16VmotNTBrUDFPdUdHTDBpUWx6ODFFMTNjSlNSZWRJSU5Vem5mdXg1cUFpM1ROTzJXeDMybFFUeGdtclptVEZ6RzVBNENjUWpNWGpmM3RIUXFsSzZJSEdNQ2F0ZE9lNFBCNGJfYkhK?oc=5)
 
-3. **大看台｜十年跑赢GDP，体育产业“好体力”**
-   大看台｜十年跑赢GDP，体育产业“好体力” 新华网。
-   `新华网` · 2027-01-01 10:13 · [原文](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQzdydzFNU2gxNlRETk9odzQzMlI2Mnp5eDl0eU45aHhWOC1sWWMyZ1l0VnpVOU5jQmZscjFmYkpId08wZXNkcVk2YXJPcWdIcVZPZ0dEeVMwcWNfNE41OEo3TnNYbkoxZFIxNkEwSUUya2FHQWtUUE13cw?oc=5)
+3. **山不在高 邛崃就好，打造多元复合户外运动精品目的地，邛崃自有解法**
+   山不在高 邛崃就好，打造多元复合户外运动精品目的地，邛崃自有解法 搜狐网。
+   `搜狐网` · 2027-01-01 19:59 · [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGdhbno3US1haE1pcjhoSkJfX21Nem9qMDRzUGltSlIwd0R1Z3RRVHhoNVJxZlJUX2NsR1dKTERQNkpaY1lVa0RCdEpra2tjZmNqRDNrZWo5RUtDX2RKeUZESlJOckloRVBHMkNmOVdqVTdQS185dElMNmQ1cS04VzRuM2ZpSEwzRkFlOA?oc=5)
 
-4. **“体育之城”罗州举办29场全国赛事，吸引7万人到访，带动当地商圈产生80亿韩元经济效益- 阿视亚经济**
-   “体育之城”罗州举办29场全国赛事，吸引7万人到访，带动当地商圈产生80亿韩元经济效益- 阿视亚经济 아시아경제。
-   `아시아경제` · 2027-01-01 09:01 · [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UXBzSzJyaFNfUlhqakZfZ1RpLVlFNFZFQzRsTkcwcHlBalFsSEdlOXVSYW1mTnNZNk82X0VQVFZnTDFPSTdNTVJhUVMxbUpRVE16aXZldTFVcmdkaU1jMlRzcmw?oc=5)
+4. **圆明园第六届欢乐冰雪季元旦启幕(3)**
+   圆明园第六届欢乐冰雪季元旦启幕(3) 凤凰网。
+   `凤凰网` · 2027-01-01 18:16 · [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YcnBteVVlbDRLUmFqcmR1QnFjT0tSazZpNVJkYTVLWDNqXzVsU3FsN0h4Y3lrb0d5OUZ4N1NiX0VTSk1JbFBjZzhmTDc?oc=5)
 
-5. **轻体育带动“顺便消费”**
-   轻体育带动“顺便消费” 中国新闻网。
-   `中国新闻网` · 2027-01-01 08:35 · [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvZGxjcDhoc01RTlZIM1pIRHFzYmdvUWViSEZnRGd2U3NIZThIeXNuR2lfdmVjVTAxWTI1YVhIQUZ4WjRIWlRyVDNfWXJYYlE2cGdWQWNBMzZKVVpJRHc3ZE0yX0UxVUNH?oc=5)
+5. **打卡哈尔滨冰雪旅游主题线路|一起开启冰雪之冠之旅②**
+   打卡哈尔滨冰雪旅游主题线路|一起开启冰雪之冠之旅② 凤凰网。
+   `凤凰网` · 2027-01-01 18:05 · [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yWmU1OWZBUjZDbWZiTHhtWlA3WXdQdnFWRDhFWlAyQlBzQ2hNOHNYVXAzYzdNWTJOcnhfUGdFSktSZzlrVVU3VnlJbjQ?oc=5)
 
-6. **青海省第五届冰雪运动会开幕-政务公开**
-   青海省第五届冰雪运动会开幕-政务公开 青海省人民政府。
-   `青海省人民政府` · 2027-01-01 06:48 · [原文](https://news.google.com/rss/articles/CBMickFVX3lxTE15a05HWEJQOTVyYnpzSnlTSkEtQWZVUGZMSThWNDFUMHF6dmxtd1JnbmVEeHMzVFZsRjN5TU9tSHNEUFZHQS0xSzBfVWY2ZFZnZ2l4bE1TZzNTY0p2LXE3UVh6NEhSMUNjV1YybVl3T2xmUQ?oc=5)
+6. **一湖碧水划出“赛事+”新赛道**
+   一湖碧水划出“赛事+”新赛道 人民网－四川频道。
+   `人民网－四川频道` · 2027-01-01 17:26 · [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE5UY1JPQ2FsZlhpVVlVQ3BWVmwzaWNCRnktbU9jcFN4V1liaHVZeEpaU1Y0bURxd0tva0E5NnlvM2VlSjBqYWZDWjJFbDdEOXo3clJxMGN6aVdaOWMyOWlKanZ0cUtxaDhBZ3c?oc=5)
 
-## 深度-行业（5）
+## 学术-征稿（2）
 
-1. **大公司安踏儿童携手国少队：这盘校园体育棋局，落子于长远未来｜情报站**
-   （该源未提供摘要，点标题看原文）
-   `懒熊体育-首页` · 2027-01-01 12:16 · [原文](https://www.lanxiongsports.com/posts/view/id/26248.html)
+1. **Heat-Safety Policy and Practice for Outdoor Physical Education in Indian Schools: A Scoping Review**
+   Extreme heat threatens outdoor physical education (PE), yet Indian schools lack PE-specifi。
+   `EdArXiv` · 2027-01-01 08:00 · [原文](https://osf.io/preprints/edarxiv/sjkx6_v1/)
 
-2. **乌雷尼亚告知百万富翁留队，大学体育回归因薪资差距落空**
-   乌雷尼亚告知百万富翁留队，大学体育回归因薪资差距落空 懂球帝。
-   `懂球帝` · 2027-01-01 10:32 · [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TU21pbUt0eVZoRjQ4RnpaSndfT05Wbk9famxNSW5GVGFFRzZpQ1dzRjNQcWFQM1B3b05GVExXbWtydWZVNkZRbUJ4cjlhZw?oc=5)
+2. **五中全会精神在基层|瓜州县依托高校支教力量扎实推进体教融合**
+   五中全会精神在基层|瓜州县依托高校支教力量扎实推进体教融合 凤凰网。
+   `凤凰网` · 2026-12-31 08:49 · [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zQXFfU1BGei1HVXZIU2ptcWJzbnRlemRmeFRyQ0FBcVRUMnh5OVk5dWE4aHBzWUFoX3JISS1keEJSdklvTmYzNkk3UHE?oc=5)
 
-3. **没有体育学部的青学大箱根三连冠，区間奖23人中20人非体育专业**
-   没有体育学部的青学大箱根三连冠，区間奖23人中20人非体育专业 懂球帝。
-   `懂球帝` · 2027-01-01 09:02 · [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XZHJLMS0zd081VU5pXzRCTkVZek1iN2xwaVB6YWdNVVVmV3F0VkhlQkhSRTFiLU1PSF9ORUI5Nm1PSmdFS09ETEdDdWlGQQ?oc=5)
+## 深度-行业（6）
 
-4. **加莱塞转投大学体育，利马联盟备好两名门将**
-   加莱塞转投大学体育，利马联盟备好两名门将 懂球帝。
-   `懂球帝` · 2026-12-31 03:33 · [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tc3hWZ3N1bW9XMDZKcTJUZkJDVWpHZGRpSmxUaW1VMUJOTkdYN1V5YzI4R3ExVUZWSThwZUtGaktmNGc5UWZDVVd2bWQzZw?oc=5)
+1. **贝勒大学吉福德踩踏对手头部后申请转学，赛季76次擒抱**
+   贝勒大学吉福德踩踏对手头部后申请转学，赛季76次擒抱 懂球帝。
+   `懂球帝` · 2027-01-02 04:02 · [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PLU43WW92M3pZck9xYWI5ZktFSjBWZy1rQzRCQmxWcjV4U3N5SC1oWkpwSXZvYVFQOEpMLTc3bGNxeXh4UmdqZlJWRUthZw?oc=5)
 
-5. **合同到2028年，坎普萨诺仍将离开国民竞技，秘鲁大学队已报价**
-   合同到2028年，坎普萨诺仍将离开国民竞技，秘鲁大学队已报价 懂球帝。
-   `懂球帝` · 2026-12-31 03:33 · [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwY1BxenB5X1kyYVJYSFRCMnl2X2x6b2xUUVVPX3FpVVJvSzA2UkFUSEpUUEJoMjRIcjhMak5VVUd5WWJIczNBU1c4NktaZw?oc=5)
+2. **罗格斯女篮签下克拉克：她上季场均9.7分，曾随弗吉尼亚进甜蜜16强**
+   罗格斯女篮签下克拉克：她上季场均9.7分，曾随弗吉尼亚进甜蜜16强 懂球帝。
+   `懂球帝` · 2027-01-02 02:47 · [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5VExYU3daMmdXeW1mNzFqWTNMVV9UZ2Rlc25HR3ZNRUloekRtcjRLQTZvVHlfWVpTVUlMcVE3R1hjQWdSNndWbmJHSGNDQQ?oc=5)
 
-## 综合-资讯（3）
+3. **秘鲁媒：前秘鲁体育大学球员酒驾疑云，撞柱致3人受伤**
+   秘鲁媒：前秘鲁体育大学球员酒驾疑云，撞柱致3人受伤 懂球帝。
+   `懂球帝` · 2027-01-02 02:23 · [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBY2U4bUVZdGVrVWxwdXkyU0EzQldKamRlM283Smk3R0ZaRi1wNVJ1R0Zla0V3NklhWjVHb0p5c1l4R1ZKZUJiQU9RZFBJWDg2dTRYNDhFaw?oc=5)
 
-1. **亚运的余温，让杭州更“热乎”了**
-   亚运的余温，让杭州更“热乎”了 新华网。
-   `新华网` · 2027-01-01 00:11 · [原文](https://news.google.com/rss/articles/CBMid0FVX3lxTE0ydzZKTzRQQUhJQ1cxaHZtVHNyb2JUQkNNdjl5eFNKVjAxVG9FYlFUUVFkVUFtcHpQMDRjN244cnVDVDRxUDlDVE1ydkIzVFlEX3dJVDhoTUQzdjNVWDRVcHRaLWpScFVOcVlLNnhtNGE1TjFDalRJ?oc=5)
+4. **咪咕体育nba无插件直播_咪咕体育nba直播高清视频播放入口_咪咕体育nba直播在线免费观看-咪咕体育nba直播**
+   咪咕体育nba无插件直播_咪咕体育nba直播高清视频播放入口_咪咕体育nba直播在线免费观看-咪咕体育nba直播 梅花网。
+   `梅花网` · 2027-01-01 07:09 · [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNNW1YVUFvVVBRZzBKSUJFc09ON0RVWWRIcFN6OEhzTlpudWctNVZhQzlHVGlJdHdOVTVpN3RBUXJMY01hMHpZR3NIemhrTWZvNDctSnNjS3RuZ3VheWZ2SDVpRXpHNlE?oc=5)
 
-2. **田野是操场 山海皆课堂——广西校园体育创新纪事之二**
-   田野是操场 山海皆课堂——广西校园体育创新纪事之二 搜狐网。
-   `搜狐网` · 2026-12-31 18:03 · [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdXZWcGZ5V041X1gxNHZ0RUxqa2c4eVdnQWV1THVQZm1Sb0VsMW9nNFZMdjVOdWZXWklEcXA3b3dWSFZJRzN4QU1uX05HNXRXeWFoVjF2VXZNVEFSVTBua0FndXJCOGZvN0o1b3BVS2lLT05IT09lTzYtMlRIZHpTeG42WTJDek1P?oc=5)
+5. **广东体育频道回看入口在线直播_广东体育频道回看入口在线直播比赛视频播放入口_广东体育频道回看入口在线直播高清免费无插件-搜球吧**
+   广东体育频道回看入口在线直播_广东体育频道回看入口在线直播比赛视频播放入口_广东体育频道回看入口在线直播高清免费无插件-搜球吧 梅花网。
+   `梅花网` · 2027-01-01 04:46 · [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00U24yZEVOVGFQOTYzOS1lV3Y0cWNaUVlEX0NrNjJKXzBVSmE3anVIVElZWl9UTnNvYlZPTEVmaXJHUl9lMVNjRzczZUpSV2kxMHRxYjk4WU1ockhpWjY3WFNjT0hxNDg?oc=5)
 
-3. **（体育）网球——沙特“六王大满贯”表演赛：穆塞蒂胜焦科维奇夺冠**
-   （体育）网球——沙特“六王大满贯”表演赛：穆塞蒂胜焦科维奇夺冠 搜狐网。
-   `搜狐网` · 2026-12-31 09:15 · [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkZPdFVaN0FkWlNmU0h3ZlkxTHdId1BTNHpIYzBUSmNQM1pqbzJrcVFOcWRiUTZUMkl1U1RCelo0bDRBNWFhMjkyZHJDRkNMWnpQUHoxMldCVTY2RnJlVmFSQVlhZ3doWHhlOFdJMVVOaDdKNElsVWxETmVySlVaRUVNRVJpbEhh?oc=5)
+6. **塞维利亚体育会(Sevilla Atletico)直播_塞维利亚体育会在线观看免费_塞维利亚体育会视频在线观看无插件_球迷网**
+   塞维利亚体育会(Sevilla Atletico)直播_塞维利亚体育会在线观看免费_塞维利亚体育会视频在线观看无插件_球迷网 梅花网。
+   `梅花网` · 2027-01-01 03:47 · [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTnNjSF9kdEVUaEswRFBnRF9pMWJvOGVhR1J4NE9XTG9lVlYzUDFWd1lhOGF0emJzeWlHZkRZYlc1VTJTaU96cnFxZWlPb2RTeDd2YjBSVEtUbGtTVzIyQUFXbXl4NGc?oc=5)
+
+## 综合-资讯（5）
+
+1. **（体育）篮球——CBA常规赛：青岛崂山啤酒胜山西汾酒**
+   （体育）篮球——CBA常规赛：青岛崂山啤酒胜山西汾酒 搜狐网。
+   `搜狐网` · 2027-01-01 22:55 · [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnFoZ212QTQ3Z2lWTmc1UXFabFd0YmNaQzNMTDhLZUM2d052R2g4SUVNUGJhbWtnbWFSM1dZcjNwUnlFbDZJbU1KSzZkRHhGbXFRdHBjOC1wM1gyUU1VS0dNN2l6ZGdNNnlYaXVrMFc0MEN2S0VNTGZDOVpnSmtyX01LWVl5dzdM?oc=5)
+
+2. **（体育）花样滑冰——全国锦标赛：男子单人滑短节目赛况**
+   （体育）花样滑冰——全国锦标赛：男子单人滑短节目赛况 搜狐网。
+   `搜狐网` · 2027-01-01 21:44 · [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmtuQWc3dEgwZF9Ya2VTZEM2VGdZcUlEd1o3RWc2YTc1ZnB3ZzZocFhnbC1ZVjJzcTZwcVRCT2dXZ0x6MEJ1RkpaQV81d2dENTh1ZHAxTmtCVlFnTlNTVFNNY1dQMy1tNXRsclhEVnozX3RKeVJINVpPUVllUmlCQjNaZWFNMHI3?oc=5)
+
+3. **抛绣球、玩飞盘，特色体育进校园——广西校园体育创新纪事之三**
+   抛绣球、玩飞盘，特色体育进校园——广西校园体育创新纪事之三 新华网。
+   `新华网` · 2027-01-01 14:31 · [原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2hYdE1KUks4eGY5LWlMdmZDN19kV0g4MXk1SHc0eTA2dy1TMkgwZFlQS21ZdXMxZk9qMm4wdkk1UXpxVmcxZmdFckk5WHAzLUJlUC1tX19VRk44dGlaQ01FMlYydk9BUjZQblFOeTJBRXpLS1drUXRDMUUwSlNwYQ?oc=5)
+
+4. **2026年新华社年度照片·体育新闻**
+   2026年新华社年度照片·体育新闻 搜狐网。
+   `搜狐网` · 2027-01-01 11:46 · [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUVJc1V0YnRBNkhuNVJTTlNRLTZxQkJKQ0k0ekdrY1pGa1hJMEdOSXI5bGdQYjFOQXo5M2xpMFJjSGkyNXlWQmpvUmRlLTdYQ2NCVW9kalZid1hDcng2bXY5VDE1aEZ5UGRjRUt0T1hkOW5WY19Tc2hjOFdZTGxqYnNUdWJuRDExVjFBSQ?oc=5)
+
+5. **（体育）长春大冬会火炬传递活动举行**
+   （体育）长春大冬会火炬传递活动举行 搜狐网。
+   `搜狐网` · 2027-01-01 08:50 · [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEpJUW84RWhDSE9QbG13NnIwbVl1cVhRNjhfXzVTREVBS0RYTWFzQVJiQWFSLW1wSEdVdnU1RkpVMjdrNFVsNExsNEtaZjQtc2xhbnV3VFJQc2c5eEtiT3FwUkNRa2lxSVNGTW1uWlp6cUZSTDdyV2xFY1BCeU01WFROeVBKSFgx?oc=5)
 
 ---
 本文件由 GitHub Actions 每日自动生成，手机端通过 Bark / 快捷指令 / RSS 阅读器接收。
